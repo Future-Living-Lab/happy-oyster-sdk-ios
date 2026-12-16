@@ -1,0 +1,740 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HappyOysterCore
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import CryptoKit
+import Foundation
+import Network
+import Security
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import zlib
+@_inheritsConvenienceInitializers @objc final public class HappyOysterCoreResources : ObjectiveC.NSObject {
+  @objc final public class var bundle: Foundation.Bundle {
+    @objc get
+  }
+  @objc override dynamic public init()
+  @objc deinit
+}
+@available(iOS 15.0, *)
+final public class OysterTokenStore : @unchecked Swift.Sendable {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(initialToken: Swift.String? = nil)
+  #endif
+  final public func update(_ newToken: Swift.String)
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public var current: Swift.String? {
+    get
+  }
+  #endif
+  final public func clear()
+  @objc deinit
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster {
+  @_spi(HappyOysterInternal) public enum ClientEnvironment {
+    @_spi(HappyOysterInternal) public static let userAgent: Swift.String
+  }
+}
+@available(iOS 15.0, *)
+public struct OysterConfig : Swift.Sendable {
+  public let apiHost: Swift.String
+  public let model: Swift.String
+  public let logLevel: HappyOysterCore.OysterLogLevel?
+  public let callbackTimeoutMs: Swift.Int
+  @_spi(HappyOysterInternal) public let gatewayPath: Foundation.URL?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(apiHost: Swift.String, model: Swift.String, logLevel: HappyOysterCore.OysterLogLevel? = nil, callbackTimeoutMs: Swift.Int = 30_000)
+  #endif
+}
+@_spi(HappyOysterInternal) @_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+final public class OysterEnvironmentMonitor : @unchecked Swift.Sendable {
+  @_spi(HappyOysterInternal) public struct Snapshot : Swift.Sendable {
+    @_spi(HappyOysterInternal) public let networkStatus: Swift.String
+    @_spi(HappyOysterInternal) public let networkType: Swift.String
+    @_spi(HappyOysterInternal) public let appState: Swift.String
+  }
+  @_spi(HappyOysterInternal) public static let shared: HappyOysterCore.OysterEnvironmentMonitor
+  @_spi(HappyOysterInternal) final public func snapshot() -> HappyOysterCore.OysterEnvironmentMonitor.Snapshot
+  @_spi(HappyOysterInternal) @objc deinit
+}
+@available(iOS 15.0, *)
+public struct OysterUnderlyingError : Swift.Equatable, Swift.Sendable {
+  public let domains: [Swift.String]
+  public let codes: [Swift.String]
+  public let userInfo: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(domains: [Swift.String], codes: [Swift.String], userInfo: Swift.String? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(domain: Swift.String, code: Swift.String, userInfo: Swift.String? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(domain: Swift.String, code: Swift.Int, userInfo: Swift.String? = nil)
+  #endif
+  public init(_ error: any Swift.Error)
+  public static func == (a: HappyOysterCore.OysterUnderlyingError, b: HappyOysterCore.OysterUnderlyingError) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public enum OysterErrorCode : Swift.String, Swift.Equatable, Swift.Sendable {
+  case notConfigured
+  case authExpired
+  case permissionDenied
+  case network
+  case worldNotFound
+  case invalidState
+  case invalidParam
+  case conflict
+  case notReady
+  case engineUnavailable
+  case streamTimeout
+  case noStreamAutoEnd
+  case serverError
+  case internalError
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+@available(iOS 15.0, *)
+public struct OysterError : Swift.Error, Swift.Equatable, Swift.Sendable {
+  public enum Component : Swift.String, Swift.Equatable, Swift.Sendable {
+    case auth
+    case network
+    case world
+    case stream
+    case media
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public let code: HappyOysterCore.OysterErrorCode
+  public let component: HappyOysterCore.OysterError.Component
+  public let message: Swift.String
+  public let recoverable: Swift.Bool
+  public let retryAfter: Foundation.TimeInterval?
+  public let requestId: Swift.String?
+  public let serverCode: Swift.Int?
+  @_spi(HappyOysterInternal) public let underlyingError: HappyOysterCore.OysterUnderlyingError?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(code: HappyOysterCore.OysterErrorCode, component: HappyOysterCore.OysterError.Component, message: Swift.String, recoverable: Swift.Bool = false, retryAfter: Foundation.TimeInterval? = nil, requestId: Swift.String? = nil, serverCode: Swift.Int? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public init(code: HappyOysterCore.OysterErrorCode, component: HappyOysterCore.OysterError.Component, message: Swift.String, recoverable: Swift.Bool = false, retryAfter: Foundation.TimeInterval? = nil, requestId: Swift.String? = nil, serverCode: Swift.Int? = nil, underlyingError: HappyOysterCore.OysterUnderlyingError?)
+  #endif
+  public static func == (a: HappyOysterCore.OysterError, b: HappyOysterCore.OysterError) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.OysterError {
+  @_spi(HappyOysterInternal) public static func transportFailure(from error: any Swift.Error) -> HappyOysterCore.OysterError
+  public static func engineUnavailable(_ message: Swift.String = "no stream engine registered; call engine.initialize() first") -> HappyOysterCore.OysterError
+  public static func notReady(_ message: Swift.String) -> HappyOysterCore.OysterError
+  public static func invalidState(_ message: Swift.String) -> HappyOysterCore.OysterError
+  public static func conflict(_ message: Swift.String) -> HappyOysterCore.OysterError
+  public static func streamTimeout(_ message: Swift.String) -> HappyOysterCore.OysterError
+  public static func noStreamAutoEnd(_ message: Swift.String) -> HappyOysterCore.OysterError
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterMonotonicClock {
+  @_spi(HappyOysterInternal) public static func now() -> Foundation.TimeInterval
+}
+@available(iOS 15.0, *)
+public struct OysterSDKError : Swift.Error {
+  public let code: Swift.Int
+  public let raw: Any?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(code: Swift.Int, raw: Any? = nil)
+  #endif
+  public var kind: HappyOysterCore.OysterErrorKind {
+    get
+  }
+  public enum Code {
+    public static let notInitialized: Swift.Int
+    public static let modelRequired: Swift.Int
+    public static let tokenMissing: Swift.Int
+    public static let tokenInvalid: Swift.Int
+    public static let noActiveTravel: Swift.Int
+    public static let invalidState: Swift.Int
+    public static let sendCommandInDirecting: Swift.Int
+    public static let concurrentStartTravel: Swift.Int
+    public static let realtimeConnectFailed: Swift.Int
+    public static let realtimeJoinTimeout: Swift.Int
+    public static let firstFrameTimeout: Swift.Int
+    public static let channelNotReady: Swift.Int
+    public static let callbackTimeout: Swift.Int
+    public static let streamAutoEnd: Swift.Int
+    public static let localNetwork: Swift.Int
+    public static let responseDecodeFailed: Swift.Int
+    public static let proxyOrUnrecognized: Swift.Int
+    public static let featureGateDisabled: Swift.Int
+    public static let invalidParam: Swift.Int
+    public static let akInvalid: Swift.Int
+    public static let signatureInvalid: Swift.Int
+    public static let timestampExpired: Swift.Int
+    public static let ticketInvalid: Swift.Int
+    public static let ticketUsed: Swift.Int
+    public static let worldNotOwned: Swift.Int
+    public static let worldNotReady: Swift.Int
+    public static let mainApiKeyRequired: Swift.Int
+    public static let contentRejected: Swift.Int
+    public static let specNotEnabled: Swift.Int
+    public static let capacityUnavailable: Swift.Int
+    public static let resourceNotFound: Swift.Int
+    public static let resourceConflict: Swift.Int
+    public static let concurrencyLimitReached: Swift.Int
+    public static let capacityExhausted: Swift.Int
+    public static let systemError: Swift.Int
+    public static let serverInternal: Swift.Int
+  }
+}
+@available(iOS 15.0, *)
+public enum OysterErrorKind : Swift.Equatable, Swift.Sendable {
+  case notInitialized
+  case tokenMissing
+  case tokenInvalid
+  case noActiveTravel
+  case invalidState
+  case sendCommandInDirecting
+  case concurrentTravel
+  case realtimeConnectFailed
+  case realtimeJoinTimeout
+  case firstFrameTimeout
+  case channelNotReady
+  case callbackTimeout
+  case localNetwork
+  case responseDecodeFailed
+  case streamAutoEnd
+  case proxyOrUnrecognized
+  case featureGateDisabled
+  case server(code: Swift.Int)
+  case unknown(code: Swift.Int)
+  public static func == (a: HappyOysterCore.OysterErrorKind, b: HappyOysterCore.OysterErrorKind) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.OysterSDKError {
+  public init(_ error: HappyOysterCore.OysterError)
+}
+public enum Oyster {
+  public static let version: Swift.String
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public struct OysterGatewayTelemetryTransport : HappyOysterCore.OysterHTTPTransport {
+  @_spi(HappyOysterInternal) public init(base: any HappyOysterCore.OysterHTTPTransport, trace: HappyOysterCore.OysterTravelTrace)
+  @_spi(HappyOysterInternal) public func data(for request: Foundation.URLRequest) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+}
+@available(iOS 15.0, *)
+public struct OysterURLSessionHTTPClient : HappyOysterCore.OysterHTTPTransport {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(session: Foundation.URLSession? = nil)
+  #endif
+  public func data(for request: Foundation.URLRequest) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+}
+@available(iOS 15.0, *)
+public protocol OysterHTTPTransport : Swift.Sendable {
+  func data(for request: Foundation.URLRequest) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.API {
+  public static let encoder: Foundation.JSONEncoder
+  public static let decoder: Foundation.JSONDecoder
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.API {
+  public static let timeoutInterval: Swift.Double
+  public static let appIdHeader: Swift.String
+  public static func endpointURL(baseURL: Foundation.URL, path: Swift.String) -> Foundation.URL
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func get(url: Foundation.URL, query: (any HappyOysterCore.Oyster.Request.RequestQuery)? = nil, token: Swift.String? = nil, appId: Swift.String? = nil) throws -> Foundation.URLRequest
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func post(url: Foundation.URL, query: (any HappyOysterCore.Oyster.Request.PostQuery)? = nil, token: Swift.String? = nil, appId: Swift.String? = nil) throws -> Foundation.URLRequest
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func patch(url: Foundation.URL, query: (any HappyOysterCore.Oyster.Request.PatchQuery)? = nil, token: Swift.String? = nil, appId: Swift.String? = nil) throws -> Foundation.URLRequest
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func put(url: Foundation.URL, query: (any HappyOysterCore.Oyster.Request.PutQuery)? = nil, token: Swift.String? = nil, appId: Swift.String? = nil) throws -> Foundation.URLRequest
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func delete(url: Foundation.URL, query: (any HappyOysterCore.Oyster.Request.DeleteQuery)? = nil, token: Swift.String? = nil, appId: Swift.String? = nil) throws -> Foundation.URLRequest
+  #endif
+  public static func decodeWrapped<Value>(type: Value.Type, from data: Foundation.Data, response: Foundation.HTTPURLResponse) throws -> HappyOysterCore.Oyster.Response.Content<Value> where Value : Swift.Decodable
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public struct OysterAPIResponse<Payload> : Swift.Decodable where Payload : Swift.Decodable {
+  @_spi(HappyOysterInternal) public static func decoded(data: Foundation.Data, response: Foundation.HTTPURLResponse, context: Swift.String) throws -> Payload
+  @_spi(HappyOysterInternal) public init(from decoder: any Swift.Decoder) throws
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.Request {
+  public protocol RequestQuery : Swift.Sendable {
+    #if compiler(>=5.3) && $NonescapableTypes
+    var queryItems: [Foundation.URLQueryItem]? { get }
+    #endif
+    #if compiler(>=5.3) && $NonescapableTypes
+    var contentType: Swift.String? { get }
+    #endif
+    #if compiler(>=5.3) && $NonescapableTypes
+    func bodyData() throws -> Foundation.Data?
+    #endif
+  }
+  public protocol GetQuery : HappyOysterCore.Oyster.Request.RequestQuery {
+  }
+  public protocol PostQuery : HappyOysterCore.Oyster.Request.RequestQuery {
+  }
+  public protocol PatchQuery : HappyOysterCore.Oyster.Request.RequestQuery {
+  }
+  public protocol PutQuery : HappyOysterCore.Oyster.Request.RequestQuery {
+  }
+  public protocol DeleteQuery : HappyOysterCore.Oyster.Request.RequestQuery {
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.Request.RequestQuery where Self : Swift.Encodable {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var contentType: Swift.String? {
+    get
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func bodyData() throws -> Foundation.Data?
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.Request.PostQuery {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var queryItems: [Foundation.URLQueryItem]? {
+    get
+  }
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.Request.PatchQuery {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var queryItems: [Foundation.URLQueryItem]? {
+    get
+  }
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.Request.PutQuery {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var queryItems: [Foundation.URLQueryItem]? {
+    get
+  }
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.Request.DeleteQuery {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var queryItems: [Foundation.URLQueryItem]? {
+    get
+  }
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster.Response {
+  public struct Content<Value> {
+    public let value: Value
+    public let success: Swift.Bool
+    public let errorCode: Swift.String?
+    public let errorMsg: Swift.String?
+    public let response: Foundation.HTTPURLResponse
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(value: Value, success: Swift.Bool, errorCode: Swift.String?, errorMsg: Swift.String?, response: Foundation.HTTPURLResponse)
+    #endif
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster {
+  public enum Request {
+  }
+  public enum Response {
+  }
+  public enum API {
+  }
+}
+@available(iOS 15.0, *)
+public enum OysterLogLevel : Swift.Int, Swift.Comparable, Swift.CaseIterable, Swift.Sendable {
+  case debug
+  case info
+  case warning
+  case error
+  public static func < (lhs: HappyOysterCore.OysterLogLevel, rhs: HappyOysterCore.OysterLogLevel) -> Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.Int)
+  #endif
+  @available(iOS 15.0, *)
+  public typealias AllCases = [HappyOysterCore.OysterLogLevel]
+  @available(iOS 15.0, *)
+  public typealias RawValue = Swift.Int
+  nonisolated public static var allCases: [HappyOysterCore.OysterLogLevel] {
+    get
+  }
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@available(iOS 15.0, *)
+public struct OysterLogTag : Swift.RawRepresentable, Swift.Hashable, Swift.Sendable {
+  public let rawValue: Swift.String
+  public init(rawValue: Swift.String)
+  public static let core: HappyOysterCore.OysterLogTag
+  public static let network: HappyOysterCore.OysterLogTag
+  public static let world: HappyOysterCore.OysterLogTag
+  public static let stream: HappyOysterCore.OysterLogTag
+  public static let control: HappyOysterCore.OysterLogTag
+  public static let sdk: HappyOysterCore.OysterLogTag
+  public static let rtcTrace: HappyOysterCore.OysterLogTag
+  @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+}
+@available(iOS 15.0, *)
+public enum OysterLog {
+  public typealias Handler = @Sendable (_ level: HappyOysterCore.OysterLogLevel, _ tag: Swift.String, _ message: Swift.String) -> Swift.Void
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func setHandler(_ newHandler: HappyOysterCore.OysterLog.Handler?)
+  #endif
+  public static func setMinimumLevel(_ level: HappyOysterCore.OysterLogLevel)
+  public static func log(_ level: HappyOysterCore.OysterLogLevel, tag: HappyOysterCore.OysterLogTag, _ message: @autoclosure () -> Swift.String)
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.Oyster {
+  public static func start(_ config: HappyOysterCore.OysterConfig)
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static var config: HappyOysterCore.OysterConfig? {
+    get
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static var tokenStore: HappyOysterCore.OysterTokenStore? {
+    get
+  }
+  #endif
+  public static func cleanup()
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterDeviceInfo {
+  @_spi(HappyOysterInternal) public static let deviceModel: Swift.String
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterGateDecision : Swift.Sendable {
+  @_spi(HappyOysterInternal) case allowed
+  @_spi(HappyOysterInternal) case disabled(reason: Swift.String?)
+  @_spi(HappyOysterInternal) case unknown
+}
+@_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+final public class OysterSettings : @unchecked Swift.Sendable {
+  public static let shared: HappyOysterCore.OysterSettings
+  public typealias DisabledHandler = @Sendable (_ reason: Swift.String?) -> Swift.Void
+  @_spi(HappyOysterInternal) final public func startPolling()
+  @_spi(HappyOysterInternal) final public func knownDecision() -> HappyOysterCore.OysterGateDecision
+  @_spi(HappyOysterInternal) final public var isSLSEnabled: Swift.Bool {
+    @_spi(HappyOysterInternal) get
+  }
+  @_spi(HappyOysterInternal) final public func refreshInBackground()
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) final public func setDisabledHandler(_ handler: HappyOysterCore.OysterSettings.DisabledHandler?)
+  #endif
+  @_spi(HappyOysterInternal) final public func ensureFreshSettings() async
+  @_spi(HappyOysterInternal) final public func ensureNotDisabled() throws
+  @_spi(HappyOysterInternal) final public func cleanup()
+  @objc deinit
+}
+@_spi(HappyOysterInternal) @_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+final public class OysterTelemetry : @unchecked Swift.Sendable {
+  @_spi(HappyOysterInternal) final public func waitForCompletion() async
+  @_spi(HappyOysterInternal) @objc deinit
+}
+@_spi(HappyOysterInternal) @_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+final public class OysterTravelTelemetry : @unchecked Swift.Sendable {
+  @_spi(HappyOysterInternal) final public func waitForCompletion() async
+  @_spi(HappyOysterInternal) @objc deinit
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterTraceLevel : Swift.String, Swift.Sendable {
+  @_spi(HappyOysterInternal) case debug
+  @_spi(HappyOysterInternal) case info
+  @_spi(HappyOysterInternal) case warning
+  @_spi(HappyOysterInternal) case error
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyOysterInternal) @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  @_spi(HappyOysterInternal) public var rawValue: Swift.String {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterSDKTraceOperation : Swift.Equatable, Swift.Sendable {
+  @_spi(HappyOysterInternal) case startTravel
+  @_spi(HappyOysterInternal) case pauseTravel
+  @_spi(HappyOysterInternal) case resumeTravel
+  @_spi(HappyOysterInternal) case rewindTravel
+  @_spi(HappyOysterInternal) case endTravel
+  @_spi(HappyOysterInternal) public static func == (a: HappyOysterCore.OysterSDKTraceOperation, b: HappyOysterCore.OysterSDKTraceOperation) -> Swift.Bool
+  @_spi(HappyOysterInternal) public func hash(into hasher: inout Swift.Hasher)
+  @_spi(HappyOysterInternal) public var hashValue: Swift.Int {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterSDKTraceEvent : Swift.Sendable {
+  @_spi(HappyOysterInternal) case initialized
+  @_spi(HappyOysterInternal) case operationBegan(HappyOysterCore.OysterSDKTraceOperation, stage: HappyOysterCore.OysterTraceStage)
+  @_spi(HappyOysterInternal) case operationSucceeded(HappyOysterCore.OysterSDKTraceOperation, phase: HappyOysterCore.OysterTracePhase, stage: HappyOysterCore.OysterTraceStage?, mode: Swift.String?, durationMs: Swift.Int)
+  @_spi(HappyOysterInternal) case operationFailed(HappyOysterCore.OysterSDKTraceOperation, stage: HappyOysterCore.OysterTraceStage, reason: HappyOysterCore.OysterTraceReason, durationMs: Swift.Int, errorCode: Swift.Int?, retriable: Swift.Bool?, errorMessage: Swift.String?, underlyingError: HappyOysterCore.OysterUnderlyingError? = nil)
+  @_spi(HappyOysterInternal) case apiCompleted(api: Swift.String, httpStatus: Swift.Int?, requestId: Swift.String?, durationMs: Swift.Int, errorCode: Swift.Int?, errorMessage: Swift.String?, retriable: Swift.Bool?, underlyingError: HappyOysterCore.OysterUnderlyingError? = nil)
+  @_spi(HappyOysterInternal) case environmentReady(mode: Swift.String)
+  @_spi(HappyOysterInternal) case runtimeError(reason: HappyOysterCore.OysterTraceReason, errorCode: Swift.Int, retriable: Swift.Bool, errorMessage: Swift.String?, underlyingError: HappyOysterCore.OysterUnderlyingError? = nil)
+  @_spi(HappyOysterInternal) case travelStatusChanged(from: Swift.String, to: Swift.String, mode: Swift.String?)
+  @_spi(HappyOysterInternal) case travelEnded(level: HappyOysterCore.OysterTraceLevel, result: HappyOysterCore.OysterTraceResult, reason: HappyOysterCore.OysterTraceReason, errorCode: Swift.Int?, errorMessage: Swift.String?, underlyingError: HappyOysterCore.OysterUnderlyingError? = nil)
+  @_spi(HappyOysterInternal) case instructAccepted(stage: HappyOysterCore.OysterTraceStage)
+  @_spi(HappyOysterInternal) case instructCompleted(accepted: Swift.Bool)
+  @_spi(HappyOysterInternal) case instructFailed(level: HappyOysterCore.OysterTraceLevel, stage: HappyOysterCore.OysterTraceStage, reason: HappyOysterCore.OysterTraceReason, errorCode: Swift.Int? = nil, retriable: Swift.Bool? = nil, errorMessage: Swift.String?, underlyingError: HappyOysterCore.OysterUnderlyingError? = nil)
+  @_spi(HappyOysterInternal) case instructDropped(reason: HappyOysterCore.OysterTraceReason)
+  @_spi(HappyOysterInternal) case commandSucceeded(bytes: Swift.Int, repeatCount: Swift.Int)
+  @_spi(HappyOysterInternal) case commandFailed(level: HappyOysterCore.OysterTraceLevel, stage: HappyOysterCore.OysterTraceStage, action: HappyOysterCore.OysterTraceAction?, reason: HappyOysterCore.OysterTraceReason, bytes: Swift.Int?, errorCode: Swift.Int? = nil, retriable: Swift.Bool? = nil, errorMessage: Swift.String?, underlyingError: HappyOysterCore.OysterUnderlyingError? = nil)
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterRTCTraceEvent : Swift.Sendable {
+  @_spi(HappyOysterInternal) case silentMicCompleted(result: Swift.Int, stage: HappyOysterCore.OysterTraceStage, durationMs: Swift.Int?)
+  @_spi(HappyOysterInternal) case joinCompleted(result: Swift.Int, stage: HappyOysterCore.OysterTraceStage, durationMs: Swift.Int?)
+  @_spi(HappyOysterInternal) case leaveBegan
+  @_spi(HappyOysterInternal) case leaveCompleted(result: Swift.Int)
+  @_spi(HappyOysterInternal) case error(code: Swift.Int?, stage: HappyOysterCore.OysterTraceStage, reason: HappyOysterCore.OysterTraceReason)
+  @_spi(HappyOysterInternal) case streamStopped(reason: HappyOysterCore.OysterTraceReason)
+  @_spi(HappyOysterInternal) case remoteUserOnline(elapsedMs: Swift.Int)
+  @_spi(HappyOysterInternal) case remoteTrackAvailable(audio: Swift.Bool, video: Swift.Bool)
+  @_spi(HappyOysterInternal) case playbackStarted(durationMs: Swift.Int?, metricEligible: Swift.Bool)
+  @_spi(HappyOysterInternal) case dataChannelReady(durationMs: Swift.Int?)
+  @_spi(HappyOysterInternal) case connectionStatusChanged(from: Swift.Int?, to: Swift.Int)
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterTraceEvent : Swift.Sendable {
+  @_spi(HappyOysterInternal) case sdk(HappyOysterCore.OysterSDKTraceEvent)
+  @_spi(HappyOysterInternal) case rtc(HappyOysterCore.OysterRTCTraceEvent)
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterPrivateTelemetryFields : Swift.Sendable, Swift.CustomStringConvertible, Swift.CustomDebugStringConvertible {
+  @_spi(HappyOysterInternal) case startTravel(ticket: Swift.String)
+  @_spi(HappyOysterInternal) case command(translation: Swift.String, rotation: Swift.String, interaction: Swift.String)
+  @_spi(HappyOysterInternal) public var description: Swift.String {
+    @_spi(HappyOysterInternal) get
+  }
+  @_spi(HappyOysterInternal) public var debugDescription: Swift.String {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterTracePhase : Swift.String, Swift.Sendable {
+  @_spi(HappyOysterInternal) case begin
+  @_spi(HappyOysterInternal) case success
+  @_spi(HappyOysterInternal) case fail
+  @_spi(HappyOysterInternal) case accepted
+  @_spi(HappyOysterInternal) case confirmed
+  @_spi(HappyOysterInternal) case terminal
+  @_spi(HappyOysterInternal) case localRelease
+  @_spi(HappyOysterInternal) case dropped
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyOysterInternal) @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  @_spi(HappyOysterInternal) public var rawValue: Swift.String {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterTraceResult : Swift.String, Swift.Sendable {
+  @_spi(HappyOysterInternal) case success
+  @_spi(HappyOysterInternal) case fail
+  @_spi(HappyOysterInternal) case dropped
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyOysterInternal) @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  @_spi(HappyOysterInternal) public var rawValue: Swift.String {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterTraceStage : Swift.String, Swift.Sendable {
+  @_spi(HappyOysterInternal) case initialize
+  @_spi(HappyOysterInternal) case precheck
+  @_spi(HappyOysterInternal) case enterTravel
+  @_spi(HappyOysterInternal) case rtcConfig
+  @_spi(HappyOysterInternal) case streamStart
+  @_spi(HappyOysterInternal) case pauseRequest
+  @_spi(HappyOysterInternal) case resumeRequest
+  @_spi(HappyOysterInternal) case rewindRequest
+  @_spi(HappyOysterInternal) case instructHTTP
+  @_spi(HappyOysterInternal) case encode
+  @_spi(HappyOysterInternal) case publishAudio
+  @_spi(HappyOysterInternal) case muteMic
+  @_spi(HappyOysterInternal) case joinSync
+  @_spi(HappyOysterInternal) case joinCallback
+  @_spi(HappyOysterInternal) case remoteTrack
+  @_spi(HappyOysterInternal) case renderBind
+  @_spi(HappyOysterInternal) case dataChannel
+  @_spi(HappyOysterInternal) case send
+  @_spi(HappyOysterInternal) case leave
+  @_spi(HappyOysterInternal) case runtime
+  @_spi(HappyOysterInternal) case localRelease
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyOysterInternal) @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  @_spi(HappyOysterInternal) public var rawValue: Swift.String {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterTraceAction : Swift.String, Swift.Sendable {
+  @_spi(HappyOysterInternal) case connection
+  @_spi(HappyOysterInternal) case remoteSubscribe
+  @_spi(HappyOysterInternal) case send
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyOysterInternal) @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  @_spi(HappyOysterInternal) public var rawValue: Swift.String {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum OysterTraceReason : Swift.String, Swift.Sendable {
+  @_spi(HappyOysterInternal) case invalidState
+  @_spi(HappyOysterInternal) case notReady
+  @_spi(HappyOysterInternal) case network
+  @_spi(HappyOysterInternal) case authentication
+  @_spi(HappyOysterInternal) case server
+  @_spi(HappyOysterInternal) case rtc
+  @_spi(HappyOysterInternal) case channelTerminated
+  @_spi(HappyOysterInternal) case remoteOffline
+  @_spi(HappyOysterInternal) case videoClosed
+  @_spi(HappyOysterInternal) case interrupted
+  @_spi(HappyOysterInternal) case userClosed
+  @_spi(HappyOysterInternal) case superseded
+  @_spi(HappyOysterInternal) case unknown
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyOysterInternal) @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  @_spi(HappyOysterInternal) public var rawValue: Swift.String {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public struct OysterTelemetryErrorDetails : Swift.Sendable {
+  @_spi(HappyOysterInternal) public let oysterError: HappyOysterCore.OysterError?
+  @_spi(HappyOysterInternal) public let requestId: Swift.String?
+  @_spi(HappyOysterInternal) public let errorCode: Swift.Int
+  @_spi(HappyOysterInternal) public let retriable: Swift.Bool?
+  @_spi(HappyOysterInternal) public let errorMessage: Swift.String?
+  @_spi(HappyOysterInternal) public let underlyingError: HappyOysterCore.OysterUnderlyingError?
+  @_spi(HappyOysterInternal) public init(_ error: any Swift.Error)
+}
+@_spi(HappyOysterInternal) @_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+@_Concurrency.MainActor final public class OysterTraceManager {
+  @_spi(HappyOysterInternal) @_Concurrency.MainActor convenience public init()
+  @_spi(HappyOysterInternal) @_Concurrency.MainActor final public func createTravel(ticket: Swift.String, travelTraceId: Swift.String) -> HappyOysterCore.OysterTravelTrace
+  @_spi(HappyOysterInternal) @_Concurrency.MainActor final public func destroyTravel(_ trace: HappyOysterCore.OysterTravelTrace)
+  @_spi(HappyOysterInternal) @_Concurrency.MainActor final public func shutdown() async
+  @_spi(HappyOysterInternal) @objc deinit
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public struct OysterTraceOperationScope : Swift.Sendable {
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public struct OysterTraceRTCScope : Swift.Sendable {
+}
+@_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+final public class OysterTravelTrace : @unchecked Swift.Sendable {
+  final public let travelTraceId: Swift.String
+  @_spi(HappyOysterInternal) final public func beginOperation() -> HappyOysterCore.OysterTraceOperationScope
+  @_spi(HappyOysterInternal) final public func bindEnvironment(channelId: Swift.String, encryptedTravelId: Swift.String)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) final public func beginRTC() -> HappyOysterCore.OysterTraceRTCScope?
+  #endif
+  @_spi(HappyOysterInternal) final public func claimPlaybackMetric() -> Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) final public func record(_ event: HappyOysterCore.OysterTraceEvent, privateFields: HappyOysterCore.OysterPrivateTelemetryFields? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) final public func record(_ event: HappyOysterCore.OysterTraceEvent, operation scope: HappyOysterCore.OysterTraceOperationScope, privateFields: HappyOysterCore.OysterPrivateTelemetryFields? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) final public func record(_ event: HappyOysterCore.OysterTraceEvent, rtc scope: HappyOysterCore.OysterTraceRTCScope, privateFields: HappyOysterCore.OysterPrivateTelemetryFields? = nil)
+  #endif
+  @objc deinit
+}
+@available(iOS 15.0, *)
+extension HappyOysterCore.OysterErrorCode : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterCore.OysterErrorCode : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterCore.OysterError.Component : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterCore.OysterError.Component : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterCore.OysterLogLevel : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterCore.OysterLogLevel : Swift.RawRepresentable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceLevel : Swift.Equatable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceLevel : Swift.Hashable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceLevel : Swift.RawRepresentable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterSDKTraceOperation : Swift.Hashable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTracePhase : Swift.Equatable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTracePhase : Swift.Hashable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTracePhase : Swift.RawRepresentable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceResult : Swift.Equatable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceResult : Swift.Hashable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceResult : Swift.RawRepresentable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceStage : Swift.Equatable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceStage : Swift.Hashable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceStage : Swift.RawRepresentable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceAction : Swift.Equatable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceAction : Swift.Hashable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceAction : Swift.RawRepresentable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceReason : Swift.Equatable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceReason : Swift.Hashable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceReason : Swift.RawRepresentable {}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+extension HappyOysterCore.OysterTraceManager : Swift.Sendable {}

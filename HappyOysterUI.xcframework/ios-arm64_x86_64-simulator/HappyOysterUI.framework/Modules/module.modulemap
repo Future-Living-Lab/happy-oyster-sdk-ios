@@ -1,0 +1,4 @@
+framework module HappyOysterUI {
+  header "HappyOysterUI-Swift.h"
+  requires objc
+}

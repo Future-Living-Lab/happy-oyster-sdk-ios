@@ -1,0 +1,4 @@
+framework module HappyOysterStreamAliRTC {
+  header "HappyOysterStreamAliRTC-Swift.h"
+  requires objc
+}

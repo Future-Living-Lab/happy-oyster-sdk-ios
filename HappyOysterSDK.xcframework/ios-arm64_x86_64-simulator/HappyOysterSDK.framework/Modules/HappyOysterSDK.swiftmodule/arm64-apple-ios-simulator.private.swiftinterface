@@ -1,0 +1,98 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HappyOysterSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import Combine
+@_exported @_spi(HappyOysterInternal) import HappyOysterCore
+@_spi(HappyOysterInternal) import HappyOysterStream
+@_exported @_spi(HappyOysterInternal) import HappyOysterWorld
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+@_Concurrency.MainActor final public class HappyOysterEngine {
+  @_Concurrency.MainActor public static let shared: HappyOysterSDK.HappyOysterEngine
+  @_Concurrency.MainActor public static let version: Swift.String
+  @_Concurrency.MainActor final public var isReady: Swift.Bool {
+    get
+  }
+  @discardableResult
+  @_Concurrency.MainActor final public func initialize(config: HappyOysterCore.OysterConfig) -> Swift.Bool
+  @_Concurrency.MainActor final public func updateToken(_ token: Swift.String)
+  @_Concurrency.MainActor final public func createTravel(ticket: Swift.String) throws -> HappyOysterSDK.OysterTravel
+  @_Concurrency.MainActor final public func cleanup() async
+  @objc deinit
+}
+@available(iOS 15.0, *)
+public enum OysterTravelEvent {
+  case statusChanged(HappyOysterWorld.OysterTravelStatus)
+  case error(HappyOysterCore.OysterSDKError)
+}
+@_hasMissingDesignatedInitializers @available(iOS 15.0, *)
+@_Concurrency.MainActor final public class OysterTravel : Combine.ObservableObject {
+  @Combine.Published @_projectedValueProperty($status) @_Concurrency.MainActor final public var status: HappyOysterWorld.OysterTravelStatus {
+    get
+  }
+  @_Concurrency.MainActor final public var $status: Combine.Published<HappyOysterWorld.OysterTravelStatus>.Publisher {
+    get
+  }
+  @_Concurrency.MainActor public static var pauseFreezeLastFrame: Swift.Bool
+  @_Concurrency.MainActor public static var pauseKeepsChannel: Swift.Bool
+  @_Concurrency.MainActor final public let trace: HappyOysterCore.OysterTravelTrace?
+  @objc deinit
+  @_Concurrency.MainActor final public var events: _Concurrency.AsyncStream<HappyOysterSDK.OysterTravelEvent> {
+    get
+  }
+  @_Concurrency.MainActor final public var isEnded: Swift.Bool {
+    get
+  }
+  @_Concurrency.MainActor final public var travelSessionId: Swift.String {
+    get
+  }
+  @_Concurrency.MainActor final public var videoView: UIKit.UIView {
+    get
+  }
+  @discardableResult
+  @_Concurrency.MainActor final public func start() async throws -> HappyOysterWorld.OysterStartTravelData
+  #if compiler(>=5.3) && $NonescapableTypes
+  @discardableResult
+  @_Concurrency.MainActor final public func start(maxExperienceTimeSec: Swift.Int?) async throws -> HappyOysterWorld.OysterStartTravelData
+  #endif
+  @discardableResult
+  @_Concurrency.MainActor final public func pause() async throws -> HappyOysterWorld.OysterTravelStateData
+  @discardableResult
+  @_Concurrency.MainActor final public func resume() async throws -> HappyOysterWorld.OysterTravelStateData
+  @discardableResult
+  @_Concurrency.MainActor final public func rewind(toSec: Foundation.TimeInterval) async throws -> HappyOysterWorld.OysterRewindTravelData
+  @discardableResult
+  @_Concurrency.MainActor final public func end() async throws -> HappyOysterWorld.OysterEndTravelData
+  @discardableResult
+  @_Concurrency.MainActor final public func sendInstruct(content: Swift.String) async throws -> HappyOysterWorld.OysterSendInstructData
+  @_Concurrency.MainActor final public func sendCommand(_ command: HappyOysterWorld.OysterAdventureCommand)
+  @_Concurrency.MainActor final public func flushCommands()
+  @_Concurrency.MainActor final public func pauseLocalAudioCapture() async
+  @_Concurrency.MainActor final public func resumeLocalAudioCapture() async
+  @available(iOS 15.0, *)
+  public typealias ObjectWillChangePublisher = Combine.ObservableObjectPublisher
+}
+@available(iOS 15.0, *)
+@_Concurrency.MainActor @preconcurrency public struct OysterVideoView : SwiftUI.UIViewRepresentable {
+  @_Concurrency.MainActor @preconcurrency public init(travel: HappyOysterSDK.OysterTravel)
+  @_Concurrency.MainActor @preconcurrency public func makeUIView(context: HappyOysterSDK.OysterVideoView.Context) -> UIKit.UIView
+  @_Concurrency.MainActor @preconcurrency public func updateUIView(_ uiView: UIKit.UIView, context: HappyOysterSDK.OysterVideoView.Context)
+  @available(iOS 15.0, *)
+  public typealias Body = Swift.Never
+  @available(iOS 15.0, *)
+  public typealias Coordinator = Swift.Void
+  @available(iOS 15.0, *)
+  public typealias UIViewType = UIKit.UIView
+}
+@available(iOS 15.0, *)
+extension HappyOysterSDK.HappyOysterEngine : Swift.Sendable {}
+@available(iOS 15.0, *)
+extension HappyOysterSDK.OysterTravel : Swift.Sendable {}
+@available(iOS 15.0, *)
+extension HappyOysterSDK.OysterVideoView : Swift.Sendable {}

@@ -1,0 +1,1109 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HappyOysterWorld
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import CoreMedia
+import CoreVideo
+import Foundation
+@_spi(HappyOysterInternal) import HappyOysterCore
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.API {
+  public enum Travel {
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.API.Travel {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func pauseTravel(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedTravelId: Swift.String, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterCore.Oyster.Response.Content<HappyOysterWorld.OysterWorld.Entity.TravelStateData>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func resumeTravel(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedTravelId: Swift.String, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterCore.Oyster.Response.Content<HappyOysterWorld.OysterWorld.Entity.TravelStateData>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func rewindTravel(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedTravelId: Swift.String, rewindToSec: Swift.Double, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterCore.Oyster.Response.Content<HappyOysterWorld.OysterWorld.Entity.RewindTravelData>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func sendPrompt(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedTravelId: Swift.String, content: Swift.String, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterCore.Oyster.Response.Content<HappyOysterWorld.OysterWorld.Entity.SendPromptData>
+  #endif
+  public static let failCodeNoStreamAutoEnd: Swift.String
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func endTravel(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedTravelId: Swift.String?, failCode: Swift.String? = nil, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterCore.Oyster.Response.Content<HappyOysterWorld.OysterWorld.Entity.EndTravelData>
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.Entity {
+  public struct TravelSummary : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedTravelId: Swift.String
+    public let status: Swift.String
+    public let mode: Swift.Int?
+    public let encryptedWorldId: Swift.String
+    public let durationSec: Swift.Int?
+    public let createdAt: Swift.String
+    public let endedAt: Swift.String?
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(encryptedTravelId: Swift.String, status: Swift.String, mode: Swift.Int?, encryptedWorldId: Swift.String, durationSec: Swift.Int?, createdAt: Swift.String, endedAt: Swift.String?)
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelSummary, b: HappyOysterWorld.OysterWorld.Entity.TravelSummary) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct TravelListPage : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let items: [HappyOysterWorld.OysterWorld.Entity.TravelSummary]
+    public let pagination: HappyOysterWorld.OysterWorld.Entity.Pagination
+    public init(items: [HappyOysterWorld.OysterWorld.Entity.TravelSummary], pagination: HappyOysterWorld.OysterWorld.Entity.Pagination)
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelListPage, b: HappyOysterWorld.OysterWorld.Entity.TravelListPage) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct TravelArtifacts : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedTravelId: Swift.String
+    public let video: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts.Video?
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(encryptedTravelId: Swift.String, video: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts.Video?)
+    #endif
+    public struct Video : Swift.Codable, Swift.Equatable, Swift.Sendable {
+      public let original: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts.Variant?
+      #if compiler(>=5.3) && $NonescapableTypes
+      public init(original: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts.Variant?)
+      #endif
+      public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts.Video, b: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts.Video) -> Swift.Bool
+      public func encode(to encoder: any Swift.Encoder) throws
+      public init(from decoder: any Swift.Decoder) throws
+    }
+    public struct Variant : Swift.Codable, Swift.Equatable, Swift.Sendable {
+      public let url: Swift.String
+      public let resolution: Swift.String?
+      public let durationSec: Swift.Int?
+      #if compiler(>=5.3) && $NonescapableTypes
+      public init(url: Swift.String, resolution: Swift.String?, durationSec: Swift.Int?)
+      #endif
+      public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts.Variant, b: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts.Variant) -> Swift.Bool
+      public func encode(to encoder: any Swift.Encoder) throws
+      public init(from decoder: any Swift.Decoder) throws
+    }
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts, b: HappyOysterWorld.OysterWorld.Entity.TravelArtifacts) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct TravelStatusDetail : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedTravelId: Swift.String?
+    public let status: Swift.String
+    public let rtcStatus: Swift.String?
+    public let updateTime: Swift.String?
+    public let userInstructions: [HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail.UserInstruction]?
+    public let chapters: [HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail.Chapter]?
+    public let characterActions: [Swift.String]?
+    public let environmentActions: [Swift.String]?
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(encryptedTravelId: Swift.String?, status: Swift.String, rtcStatus: Swift.String? = nil, updateTime: Swift.String? = nil, userInstructions: [HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail.UserInstruction]? = nil, chapters: [HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail.Chapter]? = nil, characterActions: [Swift.String]? = nil, environmentActions: [Swift.String]? = nil)
+    #endif
+    public struct UserInstruction : Swift.Codable, Swift.Equatable, Swift.Sendable {
+      public let instruction: Swift.String
+      public let relativeStartTimeMs: Swift.Int?
+      public let relativeEndTimeMs: Swift.Int?
+      public let startTime: Swift.Double?
+      public let endTime: Swift.Double?
+      public let status: Swift.String?
+      #if compiler(>=5.3) && $NonescapableTypes
+      public init(instruction: Swift.String, relativeStartTimeMs: Swift.Int? = nil, relativeEndTimeMs: Swift.Int? = nil, startTime: Swift.Double? = nil, endTime: Swift.Double? = nil, status: Swift.String? = nil)
+      #endif
+      public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail.UserInstruction, b: HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail.UserInstruction) -> Swift.Bool
+      public func encode(to encoder: any Swift.Encoder) throws
+      public init(from decoder: any Swift.Decoder) throws
+    }
+    public struct Chapter : Swift.Codable, Swift.Equatable, Swift.Sendable {
+      public let chapterId: Swift.Int
+      public let title: Swift.String?
+      public let brief: Swift.String?
+      public let actRange: [Swift.Int]?
+      public let startTime: Swift.Int?
+      public let endTime: Swift.Int?
+      public let chapterImage: Swift.String?
+      #if compiler(>=5.3) && $NonescapableTypes
+      public init(chapterId: Swift.Int, title: Swift.String? = nil, brief: Swift.String? = nil, actRange: [Swift.Int]? = nil, startTime: Swift.Int? = nil, endTime: Swift.Int? = nil, chapterImage: Swift.String? = nil)
+      #endif
+      public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail.Chapter, b: HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail.Chapter) -> Swift.Bool
+      public func encode(to encoder: any Swift.Encoder) throws
+      public init(from decoder: any Swift.Decoder) throws
+    }
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail, b: HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.API.Travel {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func list(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, page: Swift.Int, pageSize: Swift.Int, status: Swift.String? = nil, encryptedWorldId: Swift.String? = nil, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelListPage
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func artifacts(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedTravelId: Swift.String, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelArtifacts
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func status(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedTravelId: Swift.String, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.API {
+  public enum World {
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.Entity {
+  public struct WorldSummary : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedWorldId: Swift.String
+    public let name: Swift.String?
+    public let status: Swift.String
+    public let mode: Swift.Int
+    public let createdAt: Swift.String
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(encryptedWorldId: Swift.String, name: Swift.String?, status: Swift.String, mode: Swift.Int, createdAt: Swift.String)
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.WorldSummary, b: HappyOysterWorld.OysterWorld.Entity.WorldSummary) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct WorldListPage : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let items: [HappyOysterWorld.OysterWorld.Entity.WorldSummary]
+    public let pagination: HappyOysterWorld.OysterWorld.Entity.Pagination
+    public init(items: [HappyOysterWorld.OysterWorld.Entity.WorldSummary], pagination: HappyOysterWorld.OysterWorld.Entity.Pagination)
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.WorldListPage, b: HappyOysterWorld.OysterWorld.Entity.WorldListPage) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct WorldDetail : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedWorldId: Swift.String
+    public let name: Swift.String?
+    public let status: Swift.String
+    public let mode: Swift.Int
+    public let prompt: Swift.String?
+    public let aspectRatio: Swift.String?
+    public let createdAt: Swift.String
+    public let updatedAt: Swift.String
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(encryptedWorldId: Swift.String, name: Swift.String?, status: Swift.String, mode: Swift.Int, prompt: Swift.String?, createdAt: Swift.String, updatedAt: Swift.String, aspectRatio: Swift.String? = nil)
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.WorldDetail, b: HappyOysterWorld.OysterWorld.Entity.WorldDetail) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct WorldDeleteResult : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedWorldId: Swift.String
+    public let deleted: Swift.Bool
+    public init(encryptedWorldId: Swift.String, deleted: Swift.Bool)
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.WorldDeleteResult, b: HappyOysterWorld.OysterWorld.Entity.WorldDeleteResult) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct WorldBuildStatus : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedWorldId: Swift.String
+    public let status: Swift.String
+    public let firstFrame: Swift.String?
+    public let name: Swift.String?
+    public let mode: Swift.Int?
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(encryptedWorldId: Swift.String, status: Swift.String, firstFrame: Swift.String? = nil, name: Swift.String? = nil, mode: Swift.Int? = nil)
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.WorldBuildStatus, b: HappyOysterWorld.OysterWorld.Entity.WorldBuildStatus) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.API.World {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func list(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, page: Swift.Int, pageSize: Swift.Int, status: Swift.String? = nil, mode: Swift.Int? = nil, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldListPage
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func detail(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedWorldId: Swift.String, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldDetail
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func delete(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedWorldId: Swift.String, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldDeleteResult
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func create(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, spec: HappyOysterWorld.OysterWorldSpec, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldBuildStatus
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func buildStatus(transport: any HappyOysterCore.OysterHTTPTransport, baseURL: Foundation.URL, encryptedWorldId: Swift.String, token: Swift.String, appId: Swift.String?) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldBuildStatus
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld {
+  public enum Entity {
+  }
+  public enum API {
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.Entity {
+  public struct Pagination : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let page: Swift.Int
+    public let pageSize: Swift.Int
+    public let total: Swift.Int
+    public let hasMore: Swift.Bool
+    public init(page: Swift.Int, pageSize: Swift.Int, total: Swift.Int, hasMore: Swift.Bool)
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.Pagination, b: HappyOysterWorld.OysterWorld.Entity.Pagination) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct TravelStatusValue : Swift.RawRepresentable, Swift.Equatable, Swift.Hashable, Swift.Sendable {
+    public let rawValue: Swift.String
+    public init(rawValue: Swift.String)
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+  }
+  public struct ModeValue : Swift.RawRepresentable, Swift.Equatable, Swift.Hashable, Swift.Sendable {
+    public let rawValue: Swift.String
+    public init(rawValue: Swift.String)
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+  }
+  public struct TravelStateData : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedTravelId: Swift.String
+    public let status: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+    public init(encryptedTravelId: Swift.String, status: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue)
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelStateData, b: HappyOysterWorld.OysterWorld.Entity.TravelStateData) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct RewindTravelData : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedTravelId: Swift.String
+    public let status: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+    public let resumedAtSec: Swift.Double
+    public init(encryptedTravelId: Swift.String, status: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue, resumedAtSec: Swift.Double)
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.RewindTravelData, b: HappyOysterWorld.OysterWorld.Entity.RewindTravelData) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct EndTravelData : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedTravelId: Swift.String
+    public let status: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+    public let endedAt: Swift.String
+    public let durationSec: Swift.Int?
+    public let errorCode: Swift.String?
+    public let errorMessage: Swift.String?
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(encryptedTravelId: Swift.String, status: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue, endedAt: Swift.String, durationSec: Swift.Int?, errorCode: Swift.String? = nil, errorMessage: Swift.String? = nil)
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.EndTravelData, b: HappyOysterWorld.OysterWorld.Entity.EndTravelData) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public struct TravelCredential : Swift.Equatable, Swift.Sendable {
+    public let worldTicket: Swift.String
+    public let expiresIn: Swift.Int
+    public let encryptedWorldId: Swift.String
+    public init(worldTicket: Swift.String, expiresIn: Swift.Int, encryptedWorldId: Swift.String)
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.TravelCredential, b: HappyOysterWorld.OysterWorld.Entity.TravelCredential) -> Swift.Bool
+  }
+  public struct SendPromptData : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let encryptedTravelId: Swift.String
+    public let content: Swift.String
+    public let accepted: Swift.Bool
+    public init(encryptedTravelId: Swift.String, content: Swift.String, accepted: Swift.Bool)
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.SendPromptData, b: HappyOysterWorld.OysterWorld.Entity.SendPromptData) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.Entity.TravelStatusValue {
+  public static let initState: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+  public static let pending: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+  public static let running: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+  public static let paused: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+  public static let failed: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+  public static let completed: HappyOysterWorld.OysterWorld.Entity.TravelStatusValue
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.Entity.TravelStatusValue : Swift.Codable {
+  public init(from decoder: any Swift.Decoder) throws
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.Entity.ModeValue {
+  public static let adventure: HappyOysterWorld.OysterWorld.Entity.ModeValue
+  public static let directing: HappyOysterWorld.OysterWorld.Entity.ModeValue
+  public static let acting: HappyOysterWorld.OysterWorld.Entity.ModeValue
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.Entity.ModeValue : Swift.Codable {
+  public init(from decoder: any Swift.Decoder) throws
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorld.Entity {
+  public struct RTCConfig : Swift.Codable, Swift.Equatable, Swift.Sendable {
+    public let appId: Swift.String
+    public let channelId: Swift.String
+    public let userId: Swift.String
+    public let token: Swift.String
+    public let nonce: Swift.String?
+    public let role: Swift.String?
+    public let username: Swift.String?
+    public let timestamp: Swift.Int?
+    public let gslbServer: Swift.String?
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(appId: Swift.String, channelId: Swift.String, userId: Swift.String, token: Swift.String, nonce: Swift.String? = nil, role: Swift.String? = nil, username: Swift.String? = nil, timestamp: Swift.Int? = nil, gslbServer: Swift.String? = nil)
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorld.Entity.RTCConfig, b: HappyOysterWorld.OysterWorld.Entity.RTCConfig) -> Swift.Bool
+    public func encode(to encoder: any Swift.Encoder) throws
+    public init(from decoder: any Swift.Decoder) throws
+  }
+}
+@available(iOS 15.0, *)
+public struct OysterWorldSpec : Swift.Equatable, Swift.Sendable {
+  public var mode: HappyOysterWorld.OysterWorldSpec.Mode
+  public var isAsync: Swift.Bool
+  public var prompt: Swift.String?
+  public var eventStyle: HappyOysterWorld.OysterWorldSpec.EventStyle?
+  public var refWorldId: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(mode: HappyOysterWorld.OysterWorldSpec.Mode, isAsync: Swift.Bool = true, prompt: Swift.String? = nil, eventStyle: HappyOysterWorld.OysterWorldSpec.EventStyle? = nil, refWorldId: Swift.String? = nil)
+  #endif
+  public enum Mode : Swift.Equatable, Swift.Sendable {
+    case wander(perspective: HappyOysterWorld.OysterWorldSpec.Perspective = .firstPerson, upload: HappyOysterWorld.OysterWorldSpec.WanderUpload)
+    case story(HappyOysterWorld.OysterWorldSpec.StoryConfig)
+    case acting(HappyOysterWorld.OysterWorldSpec.ActingConfig)
+    public static func == (a: HappyOysterWorld.OysterWorldSpec.Mode, b: HappyOysterWorld.OysterWorldSpec.Mode) -> Swift.Bool
+  }
+  public enum Perspective : Swift.String, Swift.Equatable, Swift.Sendable {
+    case firstPerson
+    case thirdPerson
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum WanderUpload : Swift.Equatable, Swift.Sendable {
+    case firstFrame(image: HappyOysterWorld.OysterWorldSpec.ImageRef, inputImages: [HappyOysterWorld.OysterWorldSpec.ImageRef] = [])
+    case scenarioRole(scene: HappyOysterWorld.OysterWorldSpec.ImageRef, scenePrompt: Swift.String? = nil, role: HappyOysterWorld.OysterWorldSpec.ImageRef, rolePrompt: Swift.String? = nil, inputImages: [HappyOysterWorld.OysterWorldSpec.ImageRef] = [])
+    public static func == (a: HappyOysterWorld.OysterWorldSpec.WanderUpload, b: HappyOysterWorld.OysterWorldSpec.WanderUpload) -> Swift.Bool
+  }
+  public struct StoryConfig : Swift.Equatable, Swift.Sendable {
+    public var resolution: HappyOysterWorld.OysterWorldSpec.Resolution
+    public var layout: HappyOysterWorld.OysterWorldSpec.Layout?
+    public var narrative: HappyOysterWorld.OysterWorldSpec.Narrative?
+    public var inputImages: [HappyOysterWorld.OysterWorldSpec.ImageRef]
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(resolution: HappyOysterWorld.OysterWorldSpec.Resolution, layout: HappyOysterWorld.OysterWorldSpec.Layout? = nil, narrative: HappyOysterWorld.OysterWorldSpec.Narrative? = nil, inputImages: [HappyOysterWorld.OysterWorldSpec.ImageRef] = [])
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorldSpec.StoryConfig, b: HappyOysterWorld.OysterWorldSpec.StoryConfig) -> Swift.Bool
+  }
+  public struct ActingConfig : Swift.Equatable, Swift.Sendable {
+    public var upload: HappyOysterWorld.OysterWorldSpec.ActingUpload
+    public var resolution: HappyOysterWorld.OysterWorldSpec.Resolution
+    public var aspectRatio: HappyOysterWorld.OysterWorldSpec.AspectRatio
+    public var firstFrameImage: HappyOysterWorld.OysterWorldSpec.ImageRef?
+    public var inputImages: [HappyOysterWorld.OysterWorldSpec.ImageRef]
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(upload: HappyOysterWorld.OysterWorldSpec.ActingUpload = .multiRef, resolution: HappyOysterWorld.OysterWorldSpec.Resolution = .p480, aspectRatio: HappyOysterWorld.OysterWorldSpec.AspectRatio = .r9x16, firstFrameImage: HappyOysterWorld.OysterWorldSpec.ImageRef? = nil, inputImages: [HappyOysterWorld.OysterWorldSpec.ImageRef] = [])
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorldSpec.ActingConfig, b: HappyOysterWorld.OysterWorldSpec.ActingConfig) -> Swift.Bool
+  }
+  public enum ActingUpload : Swift.String, Swift.Equatable, Swift.Sendable {
+    case firstFrame
+    case multiRef
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum AspectRatio : Swift.String, Swift.Equatable, Swift.Sendable {
+    case r9x16
+    case r16x9
+    public var isPortrait: Swift.Bool {
+      get
+    }
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum Resolution : Swift.String, Swift.Equatable, Swift.Sendable {
+    case p480
+    case p720
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum Layout : Swift.String, Swift.Equatable, Swift.Sendable {
+    case stable
+    case fast
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum Narrative : Swift.String, Swift.Equatable, Swift.Sendable {
+    case calm
+    case dramatic
+    case normal
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum EventStyle : Swift.String, Swift.Equatable, Swift.Sendable {
+    case normal
+    case dramatic
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public struct ImageRef : Swift.Equatable, Swift.Sendable {
+    public var url: Swift.String
+    public var referenceType: Swift.String?
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init(url: Swift.String, referenceType: Swift.String? = nil)
+    #endif
+    public static func == (a: HappyOysterWorld.OysterWorldSpec.ImageRef, b: HappyOysterWorld.OysterWorldSpec.ImageRef) -> Swift.Bool
+  }
+  public static func == (a: HappyOysterWorld.OysterWorldSpec, b: HappyOysterWorld.OysterWorldSpec) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec : Swift.Encodable {
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.ImageRef : Swift.Encodable {
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+@available(iOS 15.0, *)
+final public class OysterWorldAPIService : Swift.Sendable {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(baseURL: Foundation.URL, tokenStore: HappyOysterCore.OysterTokenStore, appId: Swift.String? = nil, httpClient: any HappyOysterCore.OysterHTTPTransport = OysterURLSessionHTTPClient())
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func listWorlds(page: Swift.Int = 1, pageSize: Swift.Int = 10, status: Swift.String? = nil, mode: Swift.Int? = nil) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldListPage
+  #endif
+  final public func createWorld(_ spec: HappyOysterWorld.OysterWorldSpec) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldBuildStatus
+  final public func worldBuildStatus(encryptedWorldId: Swift.String) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldBuildStatus
+  final public func worldDetail(encryptedWorldId: Swift.String) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldDetail
+  final public func deleteWorld(encryptedWorldId: Swift.String) async throws -> HappyOysterWorld.OysterWorld.Entity.WorldDeleteResult
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func listTravels(page: Swift.Int = 1, pageSize: Swift.Int = 10, status: Swift.String? = nil, encryptedWorldId: Swift.String? = nil) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelListPage
+  #endif
+  final public func travelArtifacts(encryptedTravelId: Swift.String) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelArtifacts
+  final public func travelStatus(encryptedTravelId: Swift.String) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelStatusDetail
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func getTravelCredential(encryptedWorldId: Swift.String, signature: Swift.String? = nil) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelCredential
+  #endif
+  final public func pauseTravel(encryptedTravelId: Swift.String) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelStateData
+  final public func resumeTravel(encryptedTravelId: Swift.String) async throws -> HappyOysterWorld.OysterWorld.Entity.TravelStateData
+  final public func rewindTravel(encryptedTravelId: Swift.String, rewindToSec: Swift.Double) async throws -> HappyOysterWorld.OysterWorld.Entity.RewindTravelData
+  final public func sendPrompt(encryptedTravelId: Swift.String, content: Swift.String) async throws -> HappyOysterWorld.OysterWorld.Entity.SendPromptData
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func endTravel(encryptedTravelId: Swift.String?, failCode: Swift.String? = nil) async throws -> HappyOysterWorld.OysterWorld.Entity.EndTravelData
+  #endif
+  @objc deinit
+}
+@available(iOS 15.0, *)
+public struct OysterStreamAdapter : Swift.Sendable {
+  @_spi(HappyOysterInternal) public let provider: HappyOysterWorld.OysterStreamProvider.Type
+  @_spi(HappyOysterInternal) public init(_ provider: HappyOysterWorld.OysterStreamProvider.Type)
+}
+@_spi(HappyOysterInternal) @_inheritsConvenienceInitializers @available(iOS 15.0, *)
+@objc(OysterStreamProvider) open class OysterStreamProvider : ObjectiveC.NSObject {
+  @_spi(HappyOysterInternal) open class var isAvailable: Swift.Bool {
+    @_spi(HappyOysterInternal) get
+  }
+  @_spi(HappyOysterInternal) open class func supports(_ ticket: HappyOysterWorld.WorldStreamTicket) -> Swift.Bool
+  @_spi(HappyOysterInternal) open class func makeTransport() -> any HappyOysterWorld.WorldStreamTransport
+  @_spi(HappyOysterInternal) public static func hasAvailable(in providers: [HappyOysterWorld.OysterStreamProvider.Type]) -> Swift.Bool
+  @_spi(HappyOysterInternal) public static func makeTransport(from providers: [HappyOysterWorld.OysterStreamProvider.Type], for ticket: HappyOysterWorld.WorldStreamTicket) throws -> any HappyOysterWorld.WorldStreamTransport
+  @_spi(HappyOysterInternal) @objc override dynamic public init()
+  @_spi(HappyOysterInternal) @objc deinit
+}
+@available(iOS 15.0, *)
+public struct WorldStreamTicket : Swift.Equatable, Swift.Sendable {
+  public let worldId: Swift.String
+  public let travelId: Swift.String
+  public let rtcConfig: HappyOysterWorld.OysterWorld.Entity.RTCConfig?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(worldId: Swift.String, travelId: Swift.String, rtcConfig: HappyOysterWorld.OysterWorld.Entity.RTCConfig? = nil)
+  #endif
+  public static func == (a: HappyOysterWorld.WorldStreamTicket, b: HappyOysterWorld.WorldStreamTicket) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public enum WorldStreamEngineEvent : Swift.Equatable, Swift.Sendable {
+  case connected
+  case disconnected
+  case trackReceived
+  case trackStopped
+  case dataChannelReady
+  case message(Foundation.Data)
+  case failed(HappyOysterCore.OysterError)
+  case remoteEnded
+  public static func == (a: HappyOysterWorld.WorldStreamEngineEvent, b: HappyOysterWorld.WorldStreamEngineEvent) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public protocol WorldStreamFrameObserver : AnyObject, Swift.Sendable {
+  func didReceiveVideoFrame(_ pixelBuffer: CoreVideo.CVPixelBuffer, presentationTime: CoreMedia.CMTime)
+}
+@available(iOS 15.0, *)
+public protocol WorldStreamEngine : AnyObject {
+  var events: _Concurrency.AsyncStream<HappyOysterWorld.WorldStreamEngineEvent> { get }
+  var isDataChannelReady: Swift.Bool { get }
+  #if compiler(>=5.3) && $NonescapableTypes
+  var frameObserver: (any HappyOysterWorld.WorldStreamFrameObserver)? { get set }
+  #endif
+  @_Concurrency.MainActor var renderView: UIKit.UIView { get }
+  func start(_ ticket: HappyOysterWorld.WorldStreamTicket) async throws
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) func start(_ ticket: HappyOysterWorld.WorldStreamTicket, oysterTrace: HappyOysterCore.OysterTravelTrace?) async throws
+  #endif
+  func stop() async
+  func send(_ data: Foundation.Data) async throws
+  func pauseLocalAudioCapture() async
+  func resumeLocalAudioCapture() async
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldStreamEngine {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public func start(_ ticket: HappyOysterWorld.WorldStreamTicket, oysterTrace: HappyOysterCore.OysterTravelTrace?) async throws
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var frameObserver: (any HappyOysterWorld.WorldStreamFrameObserver)? {
+    get
+    set
+  }
+  #endif
+  public func pauseLocalAudioCapture() async
+  public func resumeLocalAudioCapture() async
+}
+@available(iOS 15.0, *)
+public enum WorldEngineRegistry {
+  public typealias EngineFactory = @Sendable () -> any HappyOysterWorld.WorldStreamEngine
+  public static func register(_ newFactory: @escaping HappyOysterWorld.WorldEngineRegistry.EngineFactory)
+  public static var isEngineRegistered: Swift.Bool {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func makeEngine() -> (any HappyOysterWorld.WorldStreamEngine)?
+  #endif
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldStreamTicket {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public static func make(worldId: Swift.String, travelId: Swift.String, rtcConfig: HappyOysterWorld.OysterWorld.Entity.RTCConfig?) throws -> HappyOysterWorld.WorldStreamTicket
+  #endif
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public struct WorldStreamConnectionID : Swift.Hashable, Swift.Sendable {
+  @_spi(HappyOysterInternal) public let rawValue: Foundation.UUID
+  @_spi(HappyOysterInternal) public init(rawValue: Foundation.UUID = UUID())
+  @_spi(HappyOysterInternal) public static func == (a: HappyOysterWorld.WorldStreamConnectionID, b: HappyOysterWorld.WorldStreamConnectionID) -> Swift.Bool
+  @_spi(HappyOysterInternal) public func hash(into hasher: inout Swift.Hasher)
+  @_spi(HappyOysterInternal) public var hashValue: Swift.Int {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public typealias WorldStreamTransportMaking = (HappyOysterWorld.WorldStreamTicket) throws -> any HappyOysterWorld.WorldStreamTransport
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public struct WorldStreamOpenRequest : Swift.Sendable {
+  @_spi(HappyOysterInternal) public let ticket: HappyOysterWorld.WorldStreamTicket
+  @_spi(HappyOysterInternal) public let oysterTrace: HappyOysterCore.OysterTravelTrace?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public init(ticket: HappyOysterWorld.WorldStreamTicket, oysterTrace: HappyOysterCore.OysterTravelTrace?)
+  #endif
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum WorldStreamConnectionEvent : Swift.Equatable, Swift.Sendable {
+  @_spi(HappyOysterInternal) case firstFrameReceived
+  @_spi(HappyOysterInternal) case videoOpened
+  @_spi(HappyOysterInternal) case mediaStopped
+  @_spi(HappyOysterInternal) case controlChannelReady
+  @_spi(HappyOysterInternal) case controlMessage(Foundation.Data)
+  @_spi(HappyOysterInternal) case remoteEnded
+  @_spi(HappyOysterInternal) case failed(HappyOysterCore.OysterError)
+  @_spi(HappyOysterInternal) public static func == (a: HappyOysterWorld.WorldStreamConnectionEvent, b: HappyOysterWorld.WorldStreamConnectionEvent) -> Swift.Bool
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum WorldStreamCloseOutcome : Swift.Equatable, Swift.Sendable {
+  @_spi(HappyOysterInternal) case reusable
+  @_spi(HappyOysterInternal) case unavailable(HappyOysterCore.OysterError)
+  @_spi(HappyOysterInternal) public static func == (a: HappyOysterWorld.WorldStreamCloseOutcome, b: HappyOysterWorld.WorldStreamCloseOutcome) -> Swift.Bool
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public protocol WorldStreamTransport : AnyObject {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) var frameObserver: (any HappyOysterWorld.WorldStreamFrameObserver)? { get set }
+  #endif
+  @_spi(HappyOysterInternal) @_Concurrency.MainActor var renderView: UIKit.UIView { get }
+  @_spi(HappyOysterInternal) func makeConnection(_ request: HappyOysterWorld.WorldStreamOpenRequest) throws -> any HappyOysterWorld.WorldStreamConnection
+  @_spi(HappyOysterInternal) func teardown() async
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public protocol WorldStreamConnection : AnyObject {
+  @_spi(HappyOysterInternal) var id: HappyOysterWorld.WorldStreamConnectionID { get }
+  @_spi(HappyOysterInternal) var events: _Concurrency.AsyncStream<HappyOysterWorld.WorldStreamConnectionEvent> { get }
+  @_spi(HappyOysterInternal) var isControlChannelReady: Swift.Bool { get }
+  @_spi(HappyOysterInternal) func establish() async throws
+  @_spi(HappyOysterInternal) func close() async -> HappyOysterWorld.WorldStreamCloseOutcome
+  @_spi(HappyOysterInternal) func sendControl(_ data: Foundation.Data) async throws
+  @_spi(HappyOysterInternal) func setLocalAudioCaptureSuspended(_ suspended: Swift.Bool) async
+}
+public enum OysterWorld {
+}
+@available(iOS 15.0, *)
+public struct OysterRawValue : Swift.RawRepresentable, Swift.Equatable, Swift.Hashable, Swift.Sendable {
+  public let rawValue: Swift.String
+  public init(rawValue: Swift.String)
+  @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterRawValue : Swift.Codable {
+  public init(from decoder: any Swift.Decoder) throws
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+@available(iOS 15.0, *)
+public typealias OysterTravelStatusValue = HappyOysterWorld.OysterRawValue
+@available(iOS 15.0, *)
+public typealias OysterModeValue = HappyOysterWorld.OysterRawValue
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterRawValue {
+  public static let initState: HappyOysterWorld.OysterTravelStatusValue
+  public static let pending: HappyOysterWorld.OysterTravelStatusValue
+  public static let running: HappyOysterWorld.OysterTravelStatusValue
+  public static let paused: HappyOysterWorld.OysterTravelStatusValue
+  public static let failed: HappyOysterWorld.OysterTravelStatusValue
+  public static let completed: HappyOysterWorld.OysterTravelStatusValue
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterRawValue {
+  public static let adventure: HappyOysterWorld.OysterModeValue
+  public static let directing: HappyOysterWorld.OysterModeValue
+  public static let acting: HappyOysterWorld.OysterModeValue
+}
+@available(iOS 15.0, *)
+public struct OysterStartTravelData : Swift.Equatable, Swift.Sendable {
+  public let encryptedTravelId: Swift.String
+  public let encryptedWorldId: Swift.String
+  public let mode: HappyOysterWorld.OysterModeValue
+  public let playUrl: Swift.String?
+  public let firstFrame: Swift.String?
+  public let version: Swift.String
+  public let aspectRatio: Swift.String?
+  public let model: Swift.String?
+  public let maxExperienceTimeSec: Swift.Int?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(encryptedTravelId: Swift.String, encryptedWorldId: Swift.String, mode: HappyOysterWorld.OysterModeValue, playUrl: Swift.String? = nil, firstFrame: Swift.String? = nil, version: Swift.String, aspectRatio: Swift.String? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(encryptedTravelId: Swift.String, encryptedWorldId: Swift.String, mode: HappyOysterWorld.OysterModeValue, playUrl: Swift.String? = nil, firstFrame: Swift.String? = nil, version: Swift.String, aspectRatio: Swift.String? = nil, model: Swift.String?, maxExperienceTimeSec: Swift.Int?)
+  #endif
+  public static func == (a: HappyOysterWorld.OysterStartTravelData, b: HappyOysterWorld.OysterStartTravelData) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public struct OysterTravelStateData : Swift.Equatable, Swift.Sendable {
+  public let encryptedTravelId: Swift.String
+  public let status: HappyOysterWorld.OysterTravelStatus
+  public init(encryptedTravelId: Swift.String, status: HappyOysterWorld.OysterTravelStatus)
+  public static func == (a: HappyOysterWorld.OysterTravelStateData, b: HappyOysterWorld.OysterTravelStateData) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public struct OysterRewindTravelData : Swift.Equatable, Swift.Sendable {
+  public let encryptedTravelId: Swift.String
+  public let status: HappyOysterWorld.OysterTravelStatus
+  public let resumedAtSec: Foundation.TimeInterval
+  public init(encryptedTravelId: Swift.String, status: HappyOysterWorld.OysterTravelStatus, resumedAtSec: Foundation.TimeInterval)
+  public static func == (a: HappyOysterWorld.OysterRewindTravelData, b: HappyOysterWorld.OysterRewindTravelData) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public struct OysterEndTravelData : Swift.Equatable, Swift.Sendable {
+  public let encryptedTravelId: Swift.String
+  public let status: HappyOysterWorld.OysterTravelStatus
+  public let endedAt: Foundation.Date
+  public let duration: Foundation.TimeInterval
+  public init(encryptedTravelId: Swift.String, status: HappyOysterWorld.OysterTravelStatus, endedAt: Foundation.Date, duration: Foundation.TimeInterval)
+  public static func == (a: HappyOysterWorld.OysterEndTravelData, b: HappyOysterWorld.OysterEndTravelData) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public struct OysterSendInstructData : Swift.Equatable, Swift.Sendable {
+  public let encryptedTravelId: Swift.String
+  public let content: Swift.String
+  public let accepted: Swift.Bool
+  public init(encryptedTravelId: Swift.String, content: Swift.String, accepted: Swift.Bool)
+  public static func == (a: HappyOysterWorld.OysterSendInstructData, b: HappyOysterWorld.OysterSendInstructData) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public struct OysterAdventureCommand : Swift.Equatable, Swift.Sendable {
+  public enum Translation : Swift.String, Swift.CaseIterable, Swift.Equatable, Swift.Sendable {
+    case none
+    case front, back, left, right
+    case frontLeft, frontRight, backLeft, backRight
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias AllCases = [HappyOysterWorld.OysterAdventureCommand.Translation]
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    nonisolated public static var allCases: [HappyOysterWorld.OysterAdventureCommand.Translation] {
+      get
+    }
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum Rotation : Swift.String, Swift.CaseIterable, Swift.Equatable, Swift.Sendable {
+    case none
+    case mouseUp, mouseDown, mouseLeft, mouseRight
+    case mouseUpLeft, mouseUpRight, mouseDownLeft, mouseDownRight
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias AllCases = [HappyOysterWorld.OysterAdventureCommand.Rotation]
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    nonisolated public static var allCases: [HappyOysterWorld.OysterAdventureCommand.Rotation] {
+      get
+    }
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum Interaction : Swift.String, Swift.CaseIterable, Swift.Equatable, Swift.Sendable {
+    case none
+    case jump, attack, crouch, sprint
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias AllCases = [HappyOysterWorld.OysterAdventureCommand.Interaction]
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    nonisolated public static var allCases: [HappyOysterWorld.OysterAdventureCommand.Interaction] {
+      get
+    }
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public let translation: HappyOysterWorld.OysterAdventureCommand.Translation
+  public let rotation: HappyOysterWorld.OysterAdventureCommand.Rotation
+  public let interaction: HappyOysterWorld.OysterAdventureCommand.Interaction
+  public let interactionKey: Swift.String?
+  public init(translation: HappyOysterWorld.OysterAdventureCommand.Translation = .none, rotation: HappyOysterWorld.OysterAdventureCommand.Rotation = .none, interaction: HappyOysterWorld.OysterAdventureCommand.Interaction = .none)
+  public init(translation: HappyOysterWorld.OysterAdventureCommand.Translation = .none, rotation: HappyOysterWorld.OysterAdventureCommand.Rotation = .none, interactionKey: Swift.String)
+  public init(_ params: HappyOysterWorld.WorldControlParams)
+  public static func == (a: HappyOysterWorld.OysterAdventureCommand, b: HappyOysterWorld.OysterAdventureCommand) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public enum OysterTravelStatus : Swift.String, Swift.Equatable, Swift.Sendable, Swift.CustomStringConvertible {
+  case idle
+  case prepare
+  case running
+  case paused
+  case ended
+  case failed
+  public var description: Swift.String {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterTravelStatus {
+  public init(_ status: HappyOysterWorld.WorldTravelStatus)
+}
+@available(iOS 15.0, *)
+public struct WorldControlParams : Swift.Equatable, Swift.Sendable {
+  public enum Translation : Swift.String, Swift.CaseIterable, Swift.Equatable, Swift.Sendable {
+    case front, back, left, right
+    case frontLeft, frontRight, backLeft, backRight
+    case none
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias AllCases = [HappyOysterWorld.WorldControlParams.Translation]
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    nonisolated public static var allCases: [HappyOysterWorld.WorldControlParams.Translation] {
+      get
+    }
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum Rotation : Swift.String, Swift.CaseIterable, Swift.Equatable, Swift.Sendable {
+    case mouseUp, mouseDown, mouseLeft, mouseRight
+    case mouseUpLeft, mouseUpRight, mouseDownLeft, mouseDownRight
+    case none
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias AllCases = [HappyOysterWorld.WorldControlParams.Rotation]
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    nonisolated public static var allCases: [HappyOysterWorld.WorldControlParams.Rotation] {
+      get
+    }
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public enum Interaction : Swift.String, Swift.CaseIterable, Swift.Equatable, Swift.Sendable {
+    case jump, attack, crouch, sprint
+    case none
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    @available(iOS 15.0, *)
+    public typealias AllCases = [HappyOysterWorld.WorldControlParams.Interaction]
+    @available(iOS 15.0, *)
+    public typealias RawValue = Swift.String
+    nonisolated public static var allCases: [HappyOysterWorld.WorldControlParams.Interaction] {
+      get
+    }
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+  public var translation: HappyOysterWorld.WorldControlParams.Translation
+  public var rotation: HappyOysterWorld.WorldControlParams.Rotation
+  public var interaction: HappyOysterWorld.WorldControlParams.Interaction
+  public init(translation: HappyOysterWorld.WorldControlParams.Translation = .none, rotation: HappyOysterWorld.WorldControlParams.Rotation = .none, interaction: HappyOysterWorld.WorldControlParams.Interaction = .none)
+  public static func == (a: HappyOysterWorld.WorldControlParams, b: HappyOysterWorld.WorldControlParams) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public enum WorldTravelEndReason : Swift.String, Swift.Equatable, Swift.Sendable {
+  case userClosed
+  case serverEnded
+  case sessionExpired
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  @available(iOS 15.0, *)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+@available(iOS 15.0, *)
+public enum WorldTravelStatus : Swift.Equatable, Swift.Sendable {
+  case idle
+  case connecting
+  case playing
+  case paused
+  case reconnecting
+  case ended(HappyOysterWorld.WorldTravelEndReason)
+  case failed(HappyOysterCore.OysterError)
+  public var isTerminal: Swift.Bool {
+    get
+  }
+  public var displayName: Swift.String {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var clientStreamStatusValue: Swift.String? {
+    get
+  }
+  #endif
+  public var sdkStatusValue: HappyOysterWorld.OysterTravelStatusValue {
+    get
+  }
+  public static func == (a: HappyOysterWorld.WorldTravelStatus, b: HappyOysterWorld.WorldTravelStatus) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+public struct WorldTravelSessionPolicy : Swift.Equatable, Swift.Sendable {
+  public var statusSyncIntervalWhileStreaming: Foundation.TimeInterval
+  public var statusSyncIntervalWhilePaused: Foundation.TimeInterval
+  public var pauseResumeSettleInterval: Foundation.TimeInterval
+  public var pauseKeepsChannel: Swift.Bool
+  public var reconnectWindow: Foundation.TimeInterval
+  public var commandThrottleInterval: Foundation.TimeInterval
+  public var pauseFreezeLastFrame: Swift.Bool
+  public var transitionStatusSyncInterval: Foundation.TimeInterval
+  public var transitionConfirmTimeout: Foundation.TimeInterval
+  public init(statusSyncIntervalWhileStreaming: Foundation.TimeInterval = 1, statusSyncIntervalWhilePaused: Foundation.TimeInterval = 1, pauseResumeSettleInterval: Foundation.TimeInterval = 0, pauseKeepsChannel: Swift.Bool = false, reconnectWindow: Foundation.TimeInterval = 30, commandThrottleInterval: Foundation.TimeInterval = 0.042, pauseFreezeLastFrame: Swift.Bool = false, transitionStatusSyncInterval: Foundation.TimeInterval = 0.5, transitionConfirmTimeout: Foundation.TimeInterval = 15)
+  public static let `default`: HappyOysterWorld.WorldTravelSessionPolicy
+  public static func == (a: HappyOysterWorld.WorldTravelSessionPolicy, b: HappyOysterWorld.WorldTravelSessionPolicy) -> Swift.Bool
+}
+@objc @_inheritsConvenienceInitializers @available(iOS 15.0, *)
+@_Concurrency.MainActor @preconcurrency final public class WorldPlayerView : UIKit.UIView {
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
+  #endif
+  @objc deinit
+}
+@available(iOS 15.0, *)
+public enum WorldTourSessionEvent : Swift.Equatable, Swift.Sendable {
+  case trackReceived
+  case trackStopped
+  case statusChanged(HappyOysterWorld.WorldTravelStatus)
+  case error(HappyOysterCore.OysterError)
+  case countdownTick(remainingSeconds: Swift.Int)
+  case branchRequired(options: [Swift.String])
+  case dataChannelMessage(Foundation.Data)
+  public static func == (a: HappyOysterWorld.WorldTourSessionEvent, b: HappyOysterWorld.WorldTourSessionEvent) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+@_Concurrency.MainActor final public class WorldTravelSession {
+  @_Concurrency.MainActor final public var status: HappyOysterWorld.WorldTravelStatus {
+    get
+  }
+  @_Concurrency.MainActor final public var travelId: Swift.String? {
+    get
+  }
+  @_Concurrency.MainActor final public var mode: HappyOysterWorld.OysterModeValue? {
+    get
+  }
+  @_Concurrency.MainActor final public var travelVersion: Swift.String? {
+    get
+  }
+  @_Concurrency.MainActor final public let policy: HappyOysterWorld.WorldTravelSessionPolicy
+  @_Concurrency.MainActor convenience public init(policy: HappyOysterWorld.WorldTravelSessionPolicy = .default, httpClient: any HappyOysterCore.OysterHTTPTransport = OysterURLSessionHTTPClient())
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) @_Concurrency.MainActor public init(policy: HappyOysterWorld.WorldTravelSessionPolicy = .default, httpClient: any HappyOysterCore.OysterHTTPTransport = OysterURLSessionHTTPClient(), trace: HappyOysterCore.OysterTravelTrace?)
+  #endif
+  @objc deinit
+  @_Concurrency.MainActor final public var events: _Concurrency.AsyncStream<HappyOysterWorld.WorldTravelSessionEvent> {
+    get
+  }
+  @_Concurrency.MainActor final public func attachVideo() -> HappyOysterWorld.WorldPlayerView
+  @discardableResult
+  @_Concurrency.MainActor final public func startTravel(ticket: Swift.String) async throws -> HappyOysterWorld.OysterStartTravelData
+  #if compiler(>=5.3) && $NonescapableTypes
+  @discardableResult
+  @_Concurrency.MainActor final public func startTravel(ticket: Swift.String, maxExperienceTimeSec: Swift.Int?) async throws -> HappyOysterWorld.OysterStartTravelData
+  #endif
+  @discardableResult
+  @_Concurrency.MainActor final public func pauseTravel() async throws -> HappyOysterWorld.OysterTravelStateData
+  @discardableResult
+  @_Concurrency.MainActor final public func resumeTravel() async throws -> HappyOysterWorld.OysterTravelStateData
+  @discardableResult
+  @_Concurrency.MainActor final public func rewindTravel(toSec: Swift.Double) async throws -> HappyOysterWorld.OysterRewindTravelData
+  @discardableResult
+  @_Concurrency.MainActor final public func endTravel() async throws -> HappyOysterWorld.OysterEndTravelData
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) @_Concurrency.MainActor final public func forceFail(reason: Swift.String?) async
+  #endif
+  @discardableResult
+  @_Concurrency.MainActor final public func sendPrompt(_ content: Swift.String) async throws -> HappyOysterWorld.OysterSendInstructData
+  @_Concurrency.MainActor final public func sendCommand(_ command: HappyOysterWorld.OysterAdventureCommand)
+  @_Concurrency.MainActor final public func flushCommands()
+  @_Concurrency.MainActor final public func pauseLocalAudioCapture() async
+  @_Concurrency.MainActor final public func resumeLocalAudioCapture() async
+}
+@available(iOS 15.0, *)
+public enum WorldTravelSessionEvent : Swift.Equatable, Swift.Sendable {
+  case trackReceived
+  case trackStopped
+  case statusChanged(HappyOysterWorld.WorldTravelStatus)
+  case error(HappyOysterCore.OysterError)
+  case countdownTick(remainingSeconds: Swift.Int)
+  case branchRequired(options: [Swift.String])
+  case dataChannelMessage(Foundation.Data)
+  public static func == (a: HappyOysterWorld.WorldTravelSessionEvent, b: HappyOysterWorld.WorldTravelSessionEvent) -> Swift.Bool
+}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.Perspective : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.Perspective : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.ActingUpload : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.ActingUpload : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.AspectRatio : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.AspectRatio : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.Resolution : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.Resolution : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.Layout : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.Layout : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.Narrative : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.Narrative : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.EventStyle : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterWorldSpec.EventStyle : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldControlParams.Translation : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldControlParams.Translation : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldControlParams.Rotation : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldControlParams.Rotation : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldControlParams.Interaction : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldControlParams.Interaction : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterAdventureCommand.Translation : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterAdventureCommand.Translation : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterAdventureCommand.Rotation : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterAdventureCommand.Rotation : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterAdventureCommand.Interaction : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterAdventureCommand.Interaction : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterTravelStatus : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.OysterTravelStatus : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldTravelEndReason : Swift.Hashable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldTravelEndReason : Swift.RawRepresentable {}
+@available(iOS 15.0, *)
+extension HappyOysterWorld.WorldTravelSession : Swift.Sendable {}

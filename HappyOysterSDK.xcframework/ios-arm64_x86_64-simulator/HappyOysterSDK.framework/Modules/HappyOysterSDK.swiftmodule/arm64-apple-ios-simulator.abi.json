@@ -1,0 +1,1725 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "HappyOysterSDK",
+    "printedName": "HappyOysterSDK",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "HappyOysterCore",
+        "printedName": "HappyOysterCore",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterStream",
+        "printedName": "HappyOysterStream",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "HappyOysterEngine",
+        "printedName": "HappyOysterEngine",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "HappyOysterEngine",
+                "printedName": "HappyOysterSDK.HappyOysterEngine",
+                "usr": "s:14HappyOysterSDK0aB6EngineC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0aB6EngineC6sharedACvpZ",
+            "mangledName": "$s14HappyOysterSDK0aB6EngineC6sharedACvpZ",
+            "moduleName": "HappyOysterSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HappyOysterEngine",
+                    "printedName": "HappyOysterSDK.HappyOysterEngine",
+                    "usr": "s:14HappyOysterSDK0aB6EngineC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0aB6EngineC6sharedACvgZ",
+                "mangledName": "$s14HappyOysterSDK0aB6EngineC6sharedACvgZ",
+                "moduleName": "HappyOysterSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "version",
+            "printedName": "version",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0aB6EngineC7versionSSvpZ",
+            "mangledName": "$s14HappyOysterSDK0aB6EngineC7versionSSvpZ",
+            "moduleName": "HappyOysterSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "Custom",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0aB6EngineC7versionSSvgZ",
+                "mangledName": "$s14HappyOysterSDK0aB6EngineC7versionSSvgZ",
+                "moduleName": "HappyOysterSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isReady",
+            "printedName": "isReady",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0aB6EngineC7isReadySbvp",
+            "mangledName": "$s14HappyOysterSDK0aB6EngineC7isReadySbvp",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0aB6EngineC7isReadySbvg",
+                "mangledName": "$s14HappyOysterSDK0aB6EngineC7isReadySbvg",
+                "moduleName": "HappyOysterSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "initialize",
+            "printedName": "initialize(config:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "OysterConfig",
+                "printedName": "HappyOysterCore.OysterConfig",
+                "usr": "s:15HappyOysterCore0B6ConfigV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0aB6EngineC10initialize6configSb0aB4Core0B6ConfigV_tF",
+            "mangledName": "$s14HappyOysterSDK0aB6EngineC10initialize6configSb0aB4Core0B6ConfigV_tF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "updateToken",
+            "printedName": "updateToken(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0aB6EngineC11updateTokenyySSF",
+            "mangledName": "$s14HappyOysterSDK0aB6EngineC11updateTokenyySSF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "createTravel",
+            "printedName": "createTravel(ticket:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterTravel",
+                "printedName": "HappyOysterSDK.OysterTravel",
+                "usr": "s:14HappyOysterSDK0B6TravelC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0aB6EngineC12createTravel6ticketAA0bF0CSS_tKF",
+            "mangledName": "$s14HappyOysterSDK0aB6EngineC12createTravel6ticketAA0bF0CSS_tKF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "cleanup",
+            "printedName": "cleanup()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0aB6EngineC7cleanupyyYaF",
+            "mangledName": "$s14HappyOysterSDK0aB6EngineC7cleanupyyYaF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:14HappyOysterSDK0aB6EngineC",
+        "mangledName": "$s14HappyOysterSDK0aB6EngineC",
+        "moduleName": "HappyOysterSDK",
+        "intro_iOS": "15.0",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "Custom",
+          "Available",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterCore",
+        "printedName": "HappyOysterCore",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK",
+        "declAttributes": [
+          "Exported"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK",
+        "declAttributes": [
+          "Exported"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterCore",
+        "printedName": "HappyOysterCore",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK",
+        "declAttributes": [
+          "SPIAccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OysterTravelEvent",
+        "printedName": "OysterTravelEvent",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "statusChanged",
+            "printedName": "statusChanged",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyOysterSDK.OysterTravelEvent.Type) -> (HappyOysterWorld.OysterTravelStatus) -> HappyOysterSDK.OysterTravelEvent",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(HappyOysterWorld.OysterTravelStatus) -> HappyOysterSDK.OysterTravelEvent",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OysterTravelEvent",
+                        "printedName": "HappyOysterSDK.OysterTravelEvent",
+                        "usr": "s:14HappyOysterSDK0B11TravelEventO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OysterTravelStatus",
+                        "printedName": "HappyOysterWorld.OysterTravelStatus",
+                        "usr": "s:16HappyOysterWorld0B12TravelStatusO"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyOysterSDK.OysterTravelEvent.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OysterTravelEvent",
+                        "printedName": "HappyOysterSDK.OysterTravelEvent",
+                        "usr": "s:14HappyOysterSDK0B11TravelEventO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:14HappyOysterSDK0B11TravelEventO13statusChangedyAC0aB5World0bD6StatusOcACmF",
+            "mangledName": "$s14HappyOysterSDK0B11TravelEventO13statusChangedyAC0aB5World0bD6StatusOcACmF",
+            "moduleName": "HappyOysterSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "error",
+            "printedName": "error",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyOysterSDK.OysterTravelEvent.Type) -> (HappyOysterCore.OysterSDKError) -> HappyOysterSDK.OysterTravelEvent",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(HappyOysterCore.OysterSDKError) -> HappyOysterSDK.OysterTravelEvent",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OysterTravelEvent",
+                        "printedName": "HappyOysterSDK.OysterTravelEvent",
+                        "usr": "s:14HappyOysterSDK0B11TravelEventO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OysterSDKError",
+                        "printedName": "HappyOysterCore.OysterSDKError",
+                        "usr": "s:15HappyOysterCore0B8SDKErrorV"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyOysterSDK.OysterTravelEvent.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OysterTravelEvent",
+                        "printedName": "HappyOysterSDK.OysterTravelEvent",
+                        "usr": "s:14HappyOysterSDK0B11TravelEventO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:14HappyOysterSDK0B11TravelEventO5erroryAC0aB4Core0B8SDKErrorVcACmF",
+            "mangledName": "$s14HappyOysterSDK0B11TravelEventO5erroryAC0aB4Core0B8SDKErrorVcACmF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:14HappyOysterSDK0B11TravelEventO",
+        "mangledName": "$s14HappyOysterSDK0B11TravelEventO",
+        "moduleName": "HappyOysterSDK",
+        "intro_iOS": "15.0",
+        "declAttributes": [
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OysterTravel",
+        "printedName": "OysterTravel",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "status",
+            "printedName": "status",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterTravelStatus",
+                "printedName": "HappyOysterWorld.OysterTravelStatus",
+                "usr": "s:16HappyOysterWorld0B12TravelStatusO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC6status0aB5World0bD6StatusOvp",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC6status0aB5World0bD6StatusOvp",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "ProjectedValueProperty",
+              "SetterAccess",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OysterTravelStatus",
+                    "printedName": "HappyOysterWorld.OysterTravelStatus",
+                    "usr": "s:16HappyOysterWorld0B12TravelStatusO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC6status0aB5World0bD6StatusOvg",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC6status0aB5World0bD6StatusOvg",
+                "moduleName": "HappyOysterSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "$status",
+            "printedName": "$status",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Publisher",
+                "printedName": "Combine.Published<HappyOysterWorld.OysterTravelStatus>.Publisher",
+                "usr": "s:7Combine9PublishedV9PublisherV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC7$status7Combine9PublishedV9PublisherVy0aB5World0bD6StatusO_Gvp",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC7$status7Combine9PublishedV9PublisherVy0aB5World0bD6StatusO_Gvp",
+            "moduleName": "HappyOysterSDK",
+            "implicit": true,
+            "declAttributes": [
+              "Final",
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Publisher",
+                    "printedName": "Combine.Published<HappyOysterWorld.OysterTravelStatus>.Publisher",
+                    "usr": "s:7Combine9PublishedV9PublisherV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC7$status7Combine9PublishedV9PublisherVy0aB5World0bD6StatusO_Gvg",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC7$status7Combine9PublishedV9PublisherVy0aB5World0bD6StatusO_Gvg",
+                "moduleName": "HappyOysterSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pauseFreezeLastFrame",
+            "printedName": "pauseFreezeLastFrame",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC20pauseFreezeLastFrameSbvpZ",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC20pauseFreezeLastFrameSbvpZ",
+            "moduleName": "HappyOysterSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC20pauseFreezeLastFrameSbvgZ",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC20pauseFreezeLastFrameSbvgZ",
+                "moduleName": "HappyOysterSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC20pauseFreezeLastFrameSbvsZ",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC20pauseFreezeLastFrameSbvsZ",
+                "moduleName": "HappyOysterSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC20pauseFreezeLastFrameSbvMZ",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC20pauseFreezeLastFrameSbvMZ",
+                "moduleName": "HappyOysterSDK",
+                "static": true,
+                "implicit": true,
+                "intro_iOS": "15.0",
+                "declAttributes": [
+                  "Final",
+                  "Available"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pauseKeepsChannel",
+            "printedName": "pauseKeepsChannel",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC17pauseKeepsChannelSbvpZ",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC17pauseKeepsChannelSbvpZ",
+            "moduleName": "HappyOysterSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC17pauseKeepsChannelSbvgZ",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC17pauseKeepsChannelSbvgZ",
+                "moduleName": "HappyOysterSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC17pauseKeepsChannelSbvsZ",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC17pauseKeepsChannelSbvsZ",
+                "moduleName": "HappyOysterSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC17pauseKeepsChannelSbvMZ",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC17pauseKeepsChannelSbvMZ",
+                "moduleName": "HappyOysterSDK",
+                "static": true,
+                "implicit": true,
+                "intro_iOS": "15.0",
+                "declAttributes": [
+                  "Final",
+                  "Available"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "trace",
+            "printedName": "trace",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "HappyOysterCore.OysterTravelTrace?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OysterTravelTrace",
+                    "printedName": "HappyOysterCore.OysterTravelTrace",
+                    "usr": "s:15HappyOysterCore0B11TravelTraceC"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC5trace0aB4Core0bD5TraceCSgvp",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC5trace0aB4Core0bD5TraceCSgvp",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "HappyOysterCore.OysterTravelTrace?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OysterTravelTrace",
+                        "printedName": "HappyOysterCore.OysterTravelTrace",
+                        "usr": "s:15HappyOysterCore0B11TravelTraceC"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC5trace0aB4Core0bD5TraceCSgvg",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC5trace0aB4Core0bD5TraceCSgvg",
+                "moduleName": "HappyOysterSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "events",
+            "printedName": "events",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AsyncStream",
+                "printedName": "_Concurrency.AsyncStream<HappyOysterSDK.OysterTravelEvent>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OysterTravelEvent",
+                    "printedName": "HappyOysterSDK.OysterTravelEvent",
+                    "usr": "s:14HappyOysterSDK0B11TravelEventO"
+                  }
+                ],
+                "usr": "s:ScS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC6eventsScSyAA0bD5EventOGvp",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC6eventsScSyAA0bD5EventOGvp",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AsyncStream",
+                    "printedName": "_Concurrency.AsyncStream<HappyOysterSDK.OysterTravelEvent>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OysterTravelEvent",
+                        "printedName": "HappyOysterSDK.OysterTravelEvent",
+                        "usr": "s:14HappyOysterSDK0B11TravelEventO"
+                      }
+                    ],
+                    "usr": "s:ScS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC6eventsScSyAA0bD5EventOGvg",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC6eventsScSyAA0bD5EventOGvg",
+                "moduleName": "HappyOysterSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isEnded",
+            "printedName": "isEnded",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC7isEndedSbvp",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC7isEndedSbvp",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC7isEndedSbvg",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC7isEndedSbvg",
+                "moduleName": "HappyOysterSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "travelSessionId",
+            "printedName": "travelSessionId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC15travelSessionIdSSvp",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC15travelSessionIdSSvp",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC15travelSessionIdSSvg",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC15travelSessionIdSSvg",
+                "moduleName": "HappyOysterSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "videoView",
+            "printedName": "videoView",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14HappyOysterSDK0B6TravelC9videoViewSo6UIViewCvp",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC9videoViewSo6UIViewCvp",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14HappyOysterSDK0B6TravelC9videoViewSo6UIViewCvg",
+                "mangledName": "$s14HappyOysterSDK0B6TravelC9videoViewSo6UIViewCvg",
+                "moduleName": "HappyOysterSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterStartTravelData",
+                "printedName": "HappyOysterWorld.OysterStartTravelData",
+                "usr": "s:16HappyOysterWorld0B15StartTravelDataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC5start0aB5World0b5StartD4DataVyYaKF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC5start0aB5World0b5StartD4DataVyYaKF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start(maxExperienceTimeSec:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterStartTravelData",
+                "printedName": "HappyOysterWorld.OysterStartTravelData",
+                "usr": "s:16HappyOysterWorld0B15StartTravelDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC5start20maxExperienceTimeSec0aB5World0b5StartD4DataVSiSg_tYaKF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC5start20maxExperienceTimeSec0aB5World0b5StartD4DataVSiSg_tYaKF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pause",
+            "printedName": "pause()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterTravelStateData",
+                "printedName": "HappyOysterWorld.OysterTravelStateData",
+                "usr": "s:16HappyOysterWorld0B15TravelStateDataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC5pause0aB5World0bD9StateDataVyYaKF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC5pause0aB5World0bD9StateDataVyYaKF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "resume",
+            "printedName": "resume()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterTravelStateData",
+                "printedName": "HappyOysterWorld.OysterTravelStateData",
+                "usr": "s:16HappyOysterWorld0B15TravelStateDataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC6resume0aB5World0bD9StateDataVyYaKF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC6resume0aB5World0bD9StateDataVyYaKF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "rewind",
+            "printedName": "rewind(toSec:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterRewindTravelData",
+                "printedName": "HappyOysterWorld.OysterRewindTravelData",
+                "usr": "s:16HappyOysterWorld0B16RewindTravelDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC6rewind5toSec0aB5World0b6RewindD4DataVSd_tYaKF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC6rewind5toSec0aB5World0b6RewindD4DataVSd_tYaKF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "end",
+            "printedName": "end()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterEndTravelData",
+                "printedName": "HappyOysterWorld.OysterEndTravelData",
+                "usr": "s:16HappyOysterWorld0B13EndTravelDataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC3end0aB5World0b3EndD4DataVyYaKF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC3end0aB5World0b3EndD4DataVyYaKF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sendInstruct",
+            "printedName": "sendInstruct(content:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterSendInstructData",
+                "printedName": "HappyOysterWorld.OysterSendInstructData",
+                "usr": "s:16HappyOysterWorld0B16SendInstructDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC12sendInstruct7content0aB5World0b4SendF4DataVSS_tYaKF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC12sendInstruct7content0aB5World0b4SendF4DataVSS_tYaKF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sendCommand",
+            "printedName": "sendCommand(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "OysterAdventureCommand",
+                "printedName": "HappyOysterWorld.OysterAdventureCommand",
+                "usr": "s:16HappyOysterWorld0B16AdventureCommandV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC11sendCommandyy0aB5World0b9AdventureF0VF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC11sendCommandyy0aB5World0b9AdventureF0VF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "flushCommands",
+            "printedName": "flushCommands()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC13flushCommandsyyF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC13flushCommandsyyF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pauseLocalAudioCapture",
+            "printedName": "pauseLocalAudioCapture()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC22pauseLocalAudioCaptureyyYaF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC22pauseLocalAudioCaptureyyYaF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "resumeLocalAudioCapture",
+            "printedName": "resumeLocalAudioCapture()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B6TravelC23resumeLocalAudioCaptureyyYaF",
+            "mangledName": "$s14HappyOysterSDK0B6TravelC23resumeLocalAudioCaptureyyYaF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:14HappyOysterSDK0B6TravelC",
+        "mangledName": "$s14HappyOysterSDK0B6TravelC",
+        "moduleName": "HappyOysterSDK",
+        "intro_iOS": "15.0",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "Custom",
+          "Available",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ObservableObject",
+            "printedName": "ObservableObject",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ObjectWillChangePublisher",
+                "printedName": "ObjectWillChangePublisher",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ObservableObjectPublisher",
+                    "printedName": "Combine.ObservableObjectPublisher",
+                    "usr": "s:7Combine25ObservableObjectPublisherC"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7Combine16ObservableObjectP",
+            "mangledName": "$s7Combine16ObservableObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "HappyOysterSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OysterVideoView",
+        "printedName": "OysterVideoView",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(travel:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterVideoView",
+                "printedName": "HappyOysterSDK.OysterVideoView",
+                "usr": "s:14HappyOysterSDK0B9VideoViewV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "OysterTravel",
+                "printedName": "HappyOysterSDK.OysterTravel",
+                "usr": "s:14HappyOysterSDK0B6TravelC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:14HappyOysterSDK0B9VideoViewV6travelAcA0B6TravelC_tcfc",
+            "mangledName": "$s14HappyOysterSDK0B9VideoViewV6travelAcA0B6TravelC_tcfc",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "makeUIView",
+            "printedName": "makeUIView(context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewRepresentableContext",
+                "printedName": "SwiftUI.UIViewRepresentableContext<HappyOysterSDK.OysterVideoView>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OysterVideoView",
+                    "printedName": "HappyOysterSDK.OysterVideoView",
+                    "usr": "s:14HappyOysterSDK0B9VideoViewV"
+                  }
+                ],
+                "usr": "s:7SwiftUI26UIViewRepresentableContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B9VideoViewV10makeUIView7contextSo0G0C7SwiftUI0G20RepresentableContextVyACG_tF",
+            "mangledName": "$s14HappyOysterSDK0B9VideoViewV10makeUIView7contextSo0G0C7SwiftUI0G20RepresentableContextVyACG_tF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "updateUIView",
+            "printedName": "updateUIView(_:context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewRepresentableContext",
+                "printedName": "SwiftUI.UIViewRepresentableContext<HappyOysterSDK.OysterVideoView>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OysterVideoView",
+                    "printedName": "HappyOysterSDK.OysterVideoView",
+                    "usr": "s:14HappyOysterSDK0B9VideoViewV"
+                  }
+                ],
+                "usr": "s:7SwiftUI26UIViewRepresentableContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:14HappyOysterSDK0B9VideoViewV12updateUIView_7contextySo0G0C_7SwiftUI0G20RepresentableContextVyACGtF",
+            "mangledName": "$s14HappyOysterSDK0B9VideoViewV12updateUIView_7contextySo0G0C_7SwiftUI0G20RepresentableContextVyACGtF",
+            "moduleName": "HappyOysterSDK",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:14HappyOysterSDK0B9VideoViewV",
+        "mangledName": "$s14HappyOysterSDK0B9VideoViewV",
+        "moduleName": "HappyOysterSDK",
+        "intro_iOS": "15.0",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UIViewRepresentable",
+            "printedName": "UIViewRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "UIViewType",
+                "printedName": "UIViewType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Coordinator",
+                "printedName": "Coordinator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI19UIViewRepresentableP",
+            "mangledName": "$s7SwiftUI19UIViewRepresentableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterSDK\/Sources\/HappyOysterEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1362,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterSDK\/Sources\/OysterTravel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3400,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterSDK\/Sources\/OysterTravel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4206,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterSDK\/Sources\/OysterTravel.swift",
+      "kind": "Dictionary",
+      "offset": 4767,
+      "length": 3,
+      "value": "[]"
+    }
+  ]
+}

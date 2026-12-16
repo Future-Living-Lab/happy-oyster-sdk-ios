@@ -1,0 +1,813 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "HappyOysterUI",
+    "printedName": "HappyOysterUI",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "HappyOysterCore",
+        "printedName": "HappyOysterCore",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OysterUI",
+        "printedName": "OysterUI",
+        "declKind": "Enum",
+        "usr": "s:13HappyOysterUI0bC0O",
+        "mangledName": "$s13HappyOysterUI0bC0O",
+        "moduleName": "HappyOysterUI",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "JoyconControlsView",
+        "printedName": "JoyconControlsView",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(size:onCommand:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "JoyconControlsView",
+                "printedName": "HappyOysterUI.JoyconControlsView",
+                "usr": "s:13HappyOysterUI18JoyconControlsViewV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyOysterWorld.WorldControlParams) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WorldControlParams",
+                    "printedName": "HappyOysterWorld.WorldControlParams",
+                    "usr": "s:16HappyOysterWorld0C13ControlParamsV"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13HappyOysterUI18JoyconControlsViewV4size9onCommandAC14CoreFoundation7CGFloatV_y0aB5World0M13ControlParamsVctcfc",
+            "mangledName": "$s13HappyOysterUI18JoyconControlsViewV4size9onCommandAC12CoreGraphics7CGFloatV_y0aB5World0M13ControlParamsVctcfc",
+            "moduleName": "HappyOysterUI",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "body",
+            "printedName": "body",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13HappyOysterUI18JoyconControlsViewV4bodyQrvp",
+            "mangledName": "$s13HappyOysterUI18JoyconControlsViewV4bodyQrvp",
+            "moduleName": "HappyOysterUI",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13HappyOysterUI18JoyconControlsViewV4bodyQrvg",
+                "mangledName": "$s13HappyOysterUI18JoyconControlsViewV4bodyQrvg",
+                "moduleName": "HappyOysterUI",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:13HappyOysterUI18JoyconControlsViewV",
+        "mangledName": "$s13HappyOysterUI18JoyconControlsViewV",
+        "moduleName": "HappyOysterUI",
+        "intro_iOS": "15.0",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterCore",
+        "printedName": "HappyOysterCore",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WorldStatusBadge",
+        "printedName": "WorldStatusBadge",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "status",
+            "printedName": "status",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WorldTravelStatus",
+                "printedName": "HappyOysterWorld.WorldTravelStatus",
+                "usr": "s:16HappyOysterWorld0C12TravelStatusO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13HappyOysterUI16WorldStatusBadgeV6status0abD00d6TravelE0Ovp",
+            "mangledName": "$s13HappyOysterUI16WorldStatusBadgeV6status0abD00d6TravelE0Ovp",
+            "moduleName": "HappyOysterUI",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WorldTravelStatus",
+                    "printedName": "HappyOysterWorld.WorldTravelStatus",
+                    "usr": "s:16HappyOysterWorld0C12TravelStatusO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13HappyOysterUI16WorldStatusBadgeV6status0abD00d6TravelE0Ovg",
+                "mangledName": "$s13HappyOysterUI16WorldStatusBadgeV6status0abD00d6TravelE0Ovg",
+                "moduleName": "HappyOysterUI",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(status:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WorldStatusBadge",
+                "printedName": "HappyOysterUI.WorldStatusBadge",
+                "usr": "s:13HappyOysterUI16WorldStatusBadgeV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WorldTravelStatus",
+                "printedName": "HappyOysterWorld.WorldTravelStatus",
+                "usr": "s:16HappyOysterWorld0C12TravelStatusO"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13HappyOysterUI16WorldStatusBadgeV6statusAC0abD00d6TravelE0O_tcfc",
+            "mangledName": "$s13HappyOysterUI16WorldStatusBadgeV6statusAC0abD00d6TravelE0O_tcfc",
+            "moduleName": "HappyOysterUI",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "body",
+            "printedName": "body",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13HappyOysterUI16WorldStatusBadgeV4bodyQrvp",
+            "mangledName": "$s13HappyOysterUI16WorldStatusBadgeV4bodyQrvp",
+            "moduleName": "HappyOysterUI",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13HappyOysterUI16WorldStatusBadgeV4bodyQrvg",
+                "mangledName": "$s13HappyOysterUI16WorldStatusBadgeV4bodyQrvg",
+                "moduleName": "HappyOysterUI",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "title",
+            "printedName": "title(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WorldTravelStatus",
+                "printedName": "HappyOysterWorld.WorldTravelStatus",
+                "usr": "s:16HappyOysterWorld0C12TravelStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13HappyOysterUI16WorldStatusBadgeV5title3forSS0abD00d6TravelE0O_tFZ",
+            "mangledName": "$s13HappyOysterUI16WorldStatusBadgeV5title3forSS0abD00d6TravelE0O_tFZ",
+            "moduleName": "HappyOysterUI",
+            "static": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:13HappyOysterUI16WorldStatusBadgeV",
+        "mangledName": "$s13HappyOysterUI16WorldStatusBadgeV",
+        "moduleName": "HappyOysterUI",
+        "intro_iOS": "15.0",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterCore",
+        "printedName": "HappyOysterCore",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterUI"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WorldTravelControlsView",
+        "printedName": "WorldTravelControlsView",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(onCommand:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WorldTravelControlsView",
+                "printedName": "HappyOysterUI.WorldTravelControlsView",
+                "usr": "s:13HappyOysterUI23WorldTravelControlsViewV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyOysterWorld.WorldControlParams) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WorldControlParams",
+                    "printedName": "HappyOysterWorld.WorldControlParams",
+                    "usr": "s:16HappyOysterWorld0C13ControlParamsV"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13HappyOysterUI23WorldTravelControlsViewV9onCommandACy0abD00D13ControlParamsVc_tcfc",
+            "mangledName": "$s13HappyOysterUI23WorldTravelControlsViewV9onCommandACy0abD00D13ControlParamsVc_tcfc",
+            "moduleName": "HappyOysterUI",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(showsActionButtons:onCommand:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WorldTravelControlsView",
+                "printedName": "HappyOysterUI.WorldTravelControlsView",
+                "usr": "s:13HappyOysterUI23WorldTravelControlsViewV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyOysterWorld.WorldControlParams) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WorldControlParams",
+                    "printedName": "HappyOysterWorld.WorldControlParams",
+                    "usr": "s:16HappyOysterWorld0C13ControlParamsV"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13HappyOysterUI23WorldTravelControlsViewV18showsActionButtons9onCommandACSbSg_y0abD00D13ControlParamsVctcfc",
+            "mangledName": "$s13HappyOysterUI23WorldTravelControlsViewV18showsActionButtons9onCommandACSbSg_y0abD00D13ControlParamsVctcfc",
+            "moduleName": "HappyOysterUI",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "body",
+            "printedName": "body",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13HappyOysterUI23WorldTravelControlsViewV4bodyQrvp",
+            "mangledName": "$s13HappyOysterUI23WorldTravelControlsViewV4bodyQrvp",
+            "moduleName": "HappyOysterUI",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13HappyOysterUI23WorldTravelControlsViewV4bodyQrvg",
+                "mangledName": "$s13HappyOysterUI23WorldTravelControlsViewV4bodyQrvg",
+                "moduleName": "HappyOysterUI",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:13HappyOysterUI23WorldTravelControlsViewV",
+        "mangledName": "$s13HappyOysterUI23WorldTravelControlsViewV",
+        "moduleName": "HappyOysterUI",
+        "intro_iOS": "15.0",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/JoyconControlsView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 521,
+      "length": 3,
+      "value": "132"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/WorldTravelControlsView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4827,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/WorldTravelControlsView.swift",
+      "kind": "Array",
+      "offset": 7378,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/WorldTravelControlsView.swift",
+      "kind": "FloatLiteral",
+      "offset": 7744,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/WorldTravelControlsView.swift",
+      "kind": "FloatLiteral",
+      "offset": 7750,
+      "length": 4,
+      "value": "24.0"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/WorldTravelControlsView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12337,
+      "length": 3,
+      "value": "116"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/WorldTravelControlsView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12382,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/WorldTravelControlsView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12490,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterUI\/Sources\/WorldTravelControlsView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12649,
+      "length": 1,
+      "value": "2"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HappyOysterStream
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import CoreMedia
+import CoreVideo
+import Foundation
+@_spi(HappyOysterInternal) import HappyOysterCore
+@_spi(HappyOysterInternal) import HappyOysterWorld
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_inheritsConvenienceInitializers @available(iOS 15.0, *)
+@objc(OysterStreamEngineProvider) open class OysterStreamEngineProvider : ObjectiveC.NSObject {
+  @objc required override dynamic public init()
+  @objc open class var engineId: Swift.String {
+    @objc get
+  }
+  @objc open class var priority: Swift.Int {
+    @objc get
+  }
+  @objc open var isAvailable: Swift.Bool {
+    @objc get
+  }
+  open func makeEngine() -> any HappyOysterWorld.WorldStreamEngine
+  @objc deinit
+}
+public enum OysterStream {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) nonisolated(unsafe) public static var preferredEngineId: Swift.String? {
+    @_spi(HappyOysterInternal) get
+    @_spi(HappyOysterInternal) set
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyOysterInternal) public static func register(preferred: Swift.String? = nil)
+  #endif
+  @_spi(HappyOysterInternal) public static var isRegistered: Swift.Bool {
+    @_spi(HappyOysterInternal) get
+  }
+}
+@_spi(HappyOysterInternal) @available(iOS 15.0, *)
+public enum StreamHeartbeat {
+  @_spi(HappyOysterInternal) public static let interval: Swift.Double
+  @_spi(HappyOysterInternal) public static func frame(sequence: Swift.Int) -> Foundation.Data
+}

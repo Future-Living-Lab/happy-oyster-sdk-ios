@@ -1,0 +1,823 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "HappyOysterStream",
+    "printedName": "HappyOysterStream",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OysterStreamEngineProvider",
+        "printedName": "OysterStreamEngineProvider",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OysterStreamEngineProvider",
+                "printedName": "HappyOysterStream.OysterStreamEngineProvider",
+                "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider(im)init",
+            "mangledName": "$s17HappyOysterStream0bC14EngineProviderCACycfc",
+            "moduleName": "HappyOysterStream",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "Required",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "engineId",
+            "printedName": "engineId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider(cpy)engineId",
+            "mangledName": "$s17HappyOysterStream0bC14EngineProviderC8engineIdSSvpZ",
+            "moduleName": "HappyOysterStream",
+            "static": true,
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider(cm)engineId",
+                "mangledName": "$s17HappyOysterStream0bC14EngineProviderC8engineIdSSvgZ",
+                "moduleName": "HappyOysterStream",
+                "static": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "priority",
+            "printedName": "priority",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider(cpy)priority",
+            "mangledName": "$s17HappyOysterStream0bC14EngineProviderC8prioritySivpZ",
+            "moduleName": "HappyOysterStream",
+            "static": true,
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider(cm)priority",
+                "mangledName": "$s17HappyOysterStream0bC14EngineProviderC8prioritySivgZ",
+                "moduleName": "HappyOysterStream",
+                "static": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isAvailable",
+            "printedName": "isAvailable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider(py)isAvailable",
+            "mangledName": "$s17HappyOysterStream0bC14EngineProviderC11isAvailableSbvp",
+            "moduleName": "HappyOysterStream",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider(im)isAvailable",
+                "mangledName": "$s17HappyOysterStream0bC14EngineProviderC11isAvailableSbvg",
+                "moduleName": "HappyOysterStream",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "makeEngine",
+            "printedName": "makeEngine()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WorldStreamEngine",
+                "printedName": "any HappyOysterWorld.WorldStreamEngine",
+                "usr": "s:16HappyOysterWorld0C12StreamEngineP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17HappyOysterStream0bC14EngineProviderC04makeD00aB5World0gcD0_pyF",
+            "mangledName": "$s17HappyOysterStream0bC14EngineProviderC04makeD00aB5World0gcD0_pyF",
+            "moduleName": "HappyOysterStream",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@HappyOysterStream@objc(cs)OysterStreamEngineProvider",
+        "mangledName": "$s17HappyOysterStream0bC14EngineProviderC",
+        "moduleName": "HappyOysterStream",
+        "isOpen": true,
+        "intro_iOS": "15.0",
+        "objc_name": "OysterStreamEngineProvider",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "Available",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterCore",
+        "printedName": "HappyOysterCore",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OysterStream",
+        "printedName": "OysterStream",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "preferredEngineId",
+            "printedName": "preferredEngineId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17HappyOysterStream0bC0O17preferredEngineIdSSSgvpZ",
+            "mangledName": "$s17HappyOysterStream0bC0O17preferredEngineIdSSSgvpZ",
+            "moduleName": "HappyOysterStream",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "Nonisolated",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "HappyOysterInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17HappyOysterStream0bC0O17preferredEngineIdSSSgvgZ",
+                "mangledName": "$s17HappyOysterStream0bC0O17preferredEngineIdSSSgvgZ",
+                "moduleName": "HappyOysterStream",
+                "static": true,
+                "spi_group_names": [
+                  "HappyOysterInternal"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17HappyOysterStream0bC0O17preferredEngineIdSSSgvsZ",
+                "mangledName": "$s17HappyOysterStream0bC0O17preferredEngineIdSSSgvsZ",
+                "moduleName": "HappyOysterStream",
+                "static": true,
+                "spi_group_names": [
+                  "HappyOysterInternal"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17HappyOysterStream0bC0O17preferredEngineIdSSSgvMZ",
+                "mangledName": "$s17HappyOysterStream0bC0O17preferredEngineIdSSSgvMZ",
+                "moduleName": "HappyOysterStream",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "SPIAccessControl"
+                ],
+                "spi_group_names": [
+                  "HappyOysterInternal"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "register",
+            "printedName": "register(preferred:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17HappyOysterStream0bC0O8register9preferredySSSg_tFZ",
+            "mangledName": "$s17HappyOysterStream0bC0O8register9preferredySSSg_tFZ",
+            "moduleName": "HappyOysterStream",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "HappyOysterInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "isRegistered",
+            "printedName": "isRegistered",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17HappyOysterStream0bC0O12isRegisteredSbvpZ",
+            "mangledName": "$s17HappyOysterStream0bC0O12isRegisteredSbvpZ",
+            "moduleName": "HappyOysterStream",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "HappyOysterInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17HappyOysterStream0bC0O12isRegisteredSbvgZ",
+                "mangledName": "$s17HappyOysterStream0bC0O12isRegisteredSbvgZ",
+                "moduleName": "HappyOysterStream",
+                "static": true,
+                "spi_group_names": [
+                  "HappyOysterInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17HappyOysterStream0bC0O",
+        "mangledName": "$s17HappyOysterStream0bC0O",
+        "moduleName": "HappyOysterStream",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreMedia",
+        "printedName": "CoreMedia",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreVideo",
+        "printedName": "CoreVideo",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterCore",
+        "printedName": "HappyOysterCore",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "HappyOysterWorld",
+        "printedName": "HappyOysterWorld",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyOysterStream"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "StreamHeartbeat",
+        "printedName": "StreamHeartbeat",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "interval",
+            "printedName": "interval",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17HappyOysterStream0C9HeartbeatO8intervalSdvpZ",
+            "mangledName": "$s17HappyOysterStream0C9HeartbeatO8intervalSdvpZ",
+            "moduleName": "HappyOysterStream",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "HappyOysterInternal"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17HappyOysterStream0C9HeartbeatO8intervalSdvgZ",
+                "mangledName": "$s17HappyOysterStream0C9HeartbeatO8intervalSdvgZ",
+                "moduleName": "HappyOysterStream",
+                "static": true,
+                "implicit": true,
+                "spi_group_names": [
+                  "HappyOysterInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "frame",
+            "printedName": "frame(sequence:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17HappyOysterStream0C9HeartbeatO5frame8sequence10Foundation4DataVSi_tFZ",
+            "mangledName": "$s17HappyOysterStream0C9HeartbeatO5frame8sequence10Foundation4DataVSi_tFZ",
+            "moduleName": "HappyOysterStream",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "HappyOysterInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17HappyOysterStream0C9HeartbeatO",
+        "mangledName": "$s17HappyOysterStream0C9HeartbeatO",
+        "moduleName": "HappyOysterStream",
+        "intro_iOS": "15.0",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "HappyOysterInternal"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Discovery\/OysterStreamEngineProvider.swift",
+      "kind": "StringLiteral",
+      "offset": 1292,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Discovery\/OysterStreamEngineProvider.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1456,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Discovery\/OysterStreamEngineProvider.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1730,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Internal\/LoopbackStreamEngine.swift",
+      "kind": "StringLiteral",
+      "offset": 639,
+      "length": 10,
+      "value": "\"loopback\""
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Internal\/LoopbackStreamEngine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 691,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Internal\/LoopbackStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1323,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Internal\/LoopbackStreamEngine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3711,
+      "length": 3,
+      "value": "720"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Internal\/LoopbackStreamEngine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3730,
+      "length": 4,
+      "value": "1280"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStream\/Sources\/Internal\/StreamHeartbeat.swift",
+      "kind": "IntegerLiteral",
+      "offset": 456,
+      "length": 2,
+      "value": "10"
+    }
+  ]
+}

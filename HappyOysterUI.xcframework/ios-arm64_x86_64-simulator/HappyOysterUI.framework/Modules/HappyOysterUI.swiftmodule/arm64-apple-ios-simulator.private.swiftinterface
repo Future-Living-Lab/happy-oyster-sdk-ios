@@ -1,0 +1,54 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HappyOysterUI
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import Foundation
+import HappyOysterCore
+import HappyOysterWorld
+import Swift
+import SwiftUI
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum OysterUI {
+}
+@available(iOS 15.0, *)
+@_Concurrency.MainActor @preconcurrency public struct JoyconControlsView : SwiftUICore.View {
+  public typealias CommandHandler = (HappyOysterWorld.WorldControlParams) -> Swift.Void
+  @_Concurrency.MainActor @preconcurrency public init(size: CoreFoundation.CGFloat = 132, onCommand: @escaping HappyOysterUI.JoyconControlsView.CommandHandler)
+  @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+    get
+  }
+  @available(iOS 15.0, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s13HappyOysterUI18JoyconControlsViewV4bodyQrvp", 0) __
+}
+@available(iOS 15.0, *)
+@_Concurrency.MainActor @preconcurrency public struct WorldStatusBadge : SwiftUICore.View {
+  @_Concurrency.MainActor @preconcurrency public let status: HappyOysterWorld.WorldTravelStatus
+  @_Concurrency.MainActor @preconcurrency public init(status: HappyOysterWorld.WorldTravelStatus)
+  @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+    get
+  }
+  @_Concurrency.MainActor @preconcurrency public static func title(for status: HappyOysterWorld.WorldTravelStatus) -> Swift.String
+  @available(iOS 15.0, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s13HappyOysterUI16WorldStatusBadgeV4bodyQrvp", 0) __
+}
+@available(iOS 15.0, *)
+@_Concurrency.MainActor @preconcurrency public struct WorldTravelControlsView : SwiftUICore.View {
+  public typealias CommandHandler = (HappyOysterWorld.WorldControlParams) -> Swift.Void
+  @_Concurrency.MainActor @preconcurrency public init(onCommand: @escaping HappyOysterUI.WorldTravelControlsView.CommandHandler)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency public init(showsActionButtons: Swift.Bool?, onCommand: @escaping HappyOysterUI.WorldTravelControlsView.CommandHandler)
+  #endif
+  @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+    get
+  }
+  @available(iOS 15.0, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s13HappyOysterUI23WorldTravelControlsViewV4bodyQrvp", 0) __
+}
+@available(iOS 15.0, *)
+extension HappyOysterUI.JoyconControlsView : Swift.Sendable {}
+@available(iOS 15.0, *)
+extension HappyOysterUI.WorldStatusBadge : Swift.Sendable {}
+@available(iOS 15.0, *)
+extension HappyOysterUI.WorldTravelControlsView : Swift.Sendable {}
