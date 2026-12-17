@@ -30,7 +30,9 @@ target 'YourApp' do
 
   sdk_source = {
     :git => 'https://github.com/Future-Living-Lab/happy-oyster-sdk-ios.git',
-    :tag => '0.3.0'
+    # The first install uses the latest commit on the default branch.
+    # To pin a release, uncomment the next line and replace x.y.z with its tag.
+    # :tag => 'x.y.z'
   }
 
   pod 'HappyOysterSDK', sdk_source

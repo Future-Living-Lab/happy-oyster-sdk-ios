@@ -30,7 +30,9 @@ target 'YourApp' do
 
   sdk_source = {
     :git => 'https://github.com/Future-Living-Lab/happy-oyster-sdk-ios.git',
-    :tag => '0.3.0'
+    # 省略 :tag 时，首次安装会拉取默认分支的最新提交。
+    # 如需固定版本，取消下一行的注释，将 x.y.z 替换为已发布的版本 Tag。
+    # :tag => 'x.y.z'
   }
 
   pod 'HappyOysterSDK', sdk_source
