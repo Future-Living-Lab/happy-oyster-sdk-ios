@@ -31049,597 +31049,604 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Endpoints\/OysterWorld+API+Travel.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Endpoints\/OysterWorld+API+Travel.swift",
       "kind": "StringLiteral",
       "offset": 3740,
       "length": 27,
       "value": "\"TRAVEL_NO_STREAM_AUTO_END\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4015,
       "length": 6,
       "value": "\"init\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4063,
       "length": 9,
       "value": "\"pending\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4114,
       "length": 9,
       "value": "\"running\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4164,
       "length": 8,
       "value": "\"paused\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4213,
       "length": 8,
       "value": "\"failed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4265,
       "length": 11,
       "value": "\"completed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4810,
       "length": 11,
       "value": "\"adventure\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4865,
       "length": 11,
       "value": "\"directing\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+Entity.swift",
       "kind": "StringLiteral",
       "offset": 4966,
       "length": 8,
       "value": "\"acting\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+RTCConfig.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+RTCConfig.swift",
       "kind": "StringLiteral",
       "offset": 810,
       "length": 8,
       "value": "\"app_id\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+RTCConfig.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+RTCConfig.swift",
       "kind": "StringLiteral",
       "offset": 848,
       "length": 12,
       "value": "\"channel_id\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+RTCConfig.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+RTCConfig.swift",
       "kind": "StringLiteral",
       "offset": 887,
       "length": 9,
       "value": "\"user_id\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+RTCConfig.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorld+RTCConfig.swift",
       "kind": "StringLiteral",
       "offset": 984,
       "length": 13,
       "value": "\"gslb_server\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "BooleanLiteral",
       "offset": 1307,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 2168,
       "length": 14,
       "value": "\"first_person\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 2210,
       "length": 14,
       "value": "\"third_person\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "Array",
       "offset": 2500,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "Array",
       "offset": 2801,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "Array",
       "offset": 3373,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "Array",
       "offset": 5191,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 5832,
       "length": 13,
       "value": "\"first_frame\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 5913,
       "length": 11,
       "value": "\"multi_ref\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 6276,
       "length": 6,
       "value": "\"9:16\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 6326,
       "length": 6,
       "value": "\"16:9\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 6751,
       "length": 6,
       "value": "\"480p\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 6778,
       "length": 6,
       "value": "\"720p\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 6868,
       "length": 8,
       "value": "\"Stable\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 6897,
       "length": 6,
       "value": "\"Fast\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 6988,
       "length": 6,
       "value": "\"Calm\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 7019,
       "length": 10,
       "value": "\"Dramatic\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 7052,
       "length": 8,
       "value": "\"Normal\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/Models\/OysterWorldSpec.swift",
       "kind": "StringLiteral",
       "offset": 7821,
       "length": 7,
       "value": "\"async\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/OysterWorldAPIService.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/OysterWorldAPIService.swift",
       "kind": "IntegerLiteral",
       "offset": 794,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/OysterWorldAPIService.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/OysterWorldAPIService.swift",
       "kind": "IntegerLiteral",
       "offset": 821,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/OysterWorldAPIService.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/OysterWorldAPIService.swift",
       "kind": "IntegerLiteral",
       "offset": 3444,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/API\/OysterWorldAPIService.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/API\/OysterWorldAPIService.swift",
       "kind": "IntegerLiteral",
       "offset": 3471,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 1235,
       "length": 6,
       "value": "\"init\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 1304,
       "length": 9,
       "value": "\"pending\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 1376,
       "length": 9,
       "value": "\"running\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 1448,
       "length": 8,
       "value": "\"paused\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 1519,
       "length": 8,
       "value": "\"failed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 1590,
       "length": 11,
       "value": "\"completed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 1780,
       "length": 11,
       "value": "\"adventure\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 1847,
       "length": 11,
       "value": "\"directing\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/OysterRawValue.swift",
       "kind": "StringLiteral",
       "offset": 2023,
       "length": 8,
       "value": "\"acting\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Runtime\/WorldTravelExperienceClock.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Runtime\/WorldTravelExperienceClock.swift",
       "kind": "IntegerLiteral",
       "offset": 538,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Runtime\/WorldTravelExperienceClock.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Runtime\/WorldTravelExperienceClock.swift",
       "kind": "BooleanLiteral",
       "offset": 580,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 515,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 546,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 700,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 733,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 760,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 898,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 925,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 953,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 989,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 1126,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/Session\/WorldTravelPhase.swift",
       "kind": "BooleanLiteral",
       "offset": 1157,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 9470,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 9527,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 9580,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "BooleanLiteral",
       "offset": 9617,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 9664,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "FloatLiteral",
       "offset": 9716,
       "length": 5,
       "value": "0.042"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "BooleanLiteral",
       "offset": 9760,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "FloatLiteral",
       "offset": 9820,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/Travel\/WorldTravelStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 9874,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 1688,
+      "offset": 1687,
       "length": 13,
       "value": "\"first frame\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 1941,
+      "offset": 1940,
       "length": 10,
       "value": "\"terminal\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 2171,
+      "offset": 2170,
       "length": 169,
       "value": "\"session status \""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 2210,
+      "offset": 2209,
       "length": 2,
       "value": "\" -> \""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 2235,
+      "offset": 2234,
       "length": 1,
       "value": "\" (sdk=\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 2274,
+      "offset": 2273,
       "length": 1,
       "value": "\", travel_bound=\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 2307,
+      "offset": 2306,
       "length": 1,
       "value": "\", mode=\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 2334,
+      "offset": 2333,
       "length": 3,
       "value": "\"-\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 2338,
+      "offset": 2337,
       "length": 1,
       "value": "\")\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "Array",
-      "offset": 3424,
+      "offset": 3423,
       "length": 23,
       "value": "[\"storyV2\", \"actingV2\"]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "Array",
-      "offset": 3756,
+      "offset": 3755,
       "length": 11,
       "value": "[\"storyV2\"]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 6345,
+      "offset": 6344,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 7449,
+      "offset": 7448,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "Dictionary",
-      "offset": 7552,
+      "offset": 7551,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 58864,
+      "offset": 37662,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 59849,
+      "offset": 59927,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 60912,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterWorld\/Sources\/WorldTravelSession.swift",
       "kind": "StringLiteral",
-      "offset": 60429,
+      "offset": 61492,
       "length": 10,
       "value": "\"PAUSEING\""
     }

@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		vYsVERfnpWbBaFI0H3KTBo9S3XU=
+		jEJ5DXqy846mnzxZd/84C0Gvsa0=
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		pFy4Kw2e/X0xNfEghL+jnsg+7wA=
+		vfn9/8xRxBxpeVxM2+gDZd5Wndg=
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		aLeV2xnvTHw360CwEAOpAxScPgc=
+		xbMIxRIviGMHNq8LiFWw/0lni64=
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		vYsVERfnpWbBaFI0H3KTBo9S3XU=
+		jEJ5DXqy846mnzxZd/84C0Gvsa0=
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		0PmOx+0vJV+x6ayDxFkEBWw1tgs=
+		5wzYTqjCNA3GMaTHDX90rURXnks=
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/HappyOysterCore.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		YpykaONsooM2cPfOeBNfzrB4S9g=
+		BtZqeX60G+Urh4CXo4crn6CSFt8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,7 +74,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bmqn8g6MrpoqrHWdU6Wfm4+amFPzuMPxulyFEBeGbsI=
+			wH/gCNYNX7HwCk1gOqj9fpfkRW4LsbflS0qUDiMLHiY=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -88,7 +88,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sRVM3Ual1X5TKSsqxv+3hk9MveJfDnp269ml8eL/0mc=
+			xk1cDR4rwTRdQPgQJ6n8r8nJSekAAyIx+NskjkiyL8o=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -102,14 +102,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Lpr21t6q+lwqoU/cIzFBvxTs/VkZMd1fBLblxVlDxXU=
+			Ne+VhHfnSHsZ9+7Ld4wWd7uda9DnQG3X5G8TU4csIvo=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bmqn8g6MrpoqrHWdU6Wfm4+amFPzuMPxulyFEBeGbsI=
+			wH/gCNYNX7HwCk1gOqj9fpfkRW4LsbflS0qUDiMLHiY=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -123,7 +123,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jZzxhLSCfnbm9Q2nqxxzpEf/CxQAvwKJIlsyjWx5fXk=
+			wZxT9egcB+5E4Ri/kzQeXB+MU2KEJnYBij8hoZaNm10=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -137,7 +137,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bycHLQr67WmvIDCOlOVx0DnjmLNqpPm5m8/65plL5Ys=
+			2Gim+zEnLuE2bsOFXIXFnX6CsoogQogZi+Rf/pR4yOo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

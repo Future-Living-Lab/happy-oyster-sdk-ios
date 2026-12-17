@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Z8p1y6/pcJcSucgAg2IqM08y2Uc=
+		pjY8yC+Ow5Sizf7l0w8Wdn8Rz80=
 		</data>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3MXUlJWehGwiiK5nzJnV91cBY80=
+		30x1fhy3iWJHyjDRxlcbg0UGzh0=
 		</data>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Z8p1y6/pcJcSucgAg2IqM08y2Uc=
+		pjY8yC+Ow5Sizf7l0w8Wdn8Rz80=
 		</data>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5PMiSo95cVQWk0kgjWRWSTGAm/s=
+		uZauVafEQ/35RG1eYTtNxO5kecA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PdX/ts27QKw9wfJ0h3V/4USLRb0D28nhYBcM530uPE4=
+			ZQScT/SmA4CiACKkYeRnbo8yLAQyWy31Ezye/kD5mGs=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xMBeHL2yGChoj/f3AQPGs4DDZlh+GwDJLApUkm1O16g=
+			DfqjdhJy60mtIHWGzcQyCaHth37RyMpuIIvabrTLPcQ=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PdX/ts27QKw9wfJ0h3V/4USLRb0D28nhYBcM530uPE4=
+			ZQScT/SmA4CiACKkYeRnbo8yLAQyWy31Ezye/kD5mGs=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterStreamAliRTC.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mbCHhvAA6QelLkB8v/OuZYgxjf3ugE5ao+O8p57RTqU=
+			G1zc+Yg8llrD79M0LtdWQXDYBzONptFgz2Bp5Kupv3U=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

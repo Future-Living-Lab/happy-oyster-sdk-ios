@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/HappyOysterStream.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		bayOdnndYBtW/qMjd9H+2E0SSLE=
+		oCEWjpdqgxisQChIQmghZOO5TVc=
 		</data>
 		<key>Modules/HappyOysterStream.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/HappyOysterStream.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		uu2DXNaTn65kjSI2hIGzC9RhdaQ=
+		Ite9K8QpD2O5jDsLDtvlxwLSvws=
 		</data>
 		<key>Modules/HappyOysterStream.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		bayOdnndYBtW/qMjd9H+2E0SSLE=
+		oCEWjpdqgxisQChIQmghZOO5TVc=
 		</data>
 		<key>Modules/HappyOysterStream.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/HappyOysterStream.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		0FAcFv3PLl/gyWl0g5FIWC8LoLs=
+		REEkTMG9Wz0xBOYsEwAU3JUd7Q4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ITfKtOuRvqtnph5LGjUqvJd6MsGQx14qUGKfvqrvNq8=
+			XzogdFKieU+9RFvrYKte8CxishBrC52smzVne1HOKSs=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterStream.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rbfxw+2oRbYVdLdaWiBZc6VZyhPECV0Ny6807g7f5Os=
+			Ipr51CHX6M6Y7dE27c+ovQfrTR738IDtw/ttaChpBrY=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterStream.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ITfKtOuRvqtnph5LGjUqvJd6MsGQx14qUGKfvqrvNq8=
+			XzogdFKieU+9RFvrYKte8CxishBrC52smzVne1HOKSs=
 			</data>
 		</dict>
 		<key>Modules/HappyOysterStream.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Uib7RXBjJCVvJAxd7LljKMs8+nre3HGh0w4045Gqc1Y=
+			ayVSqr7+DNxzgcQ6FWO3+e/QyG3+5SZRxi2pkkWm5h0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

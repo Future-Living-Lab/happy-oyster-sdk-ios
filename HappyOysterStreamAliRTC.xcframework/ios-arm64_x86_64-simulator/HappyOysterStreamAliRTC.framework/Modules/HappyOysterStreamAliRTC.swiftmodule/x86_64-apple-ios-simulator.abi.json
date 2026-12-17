@@ -225,98 +225,98 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCBoundedOperation.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCBoundedOperation.swift",
       "kind": "BooleanLiteral",
       "offset": 2078,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCProcessCoordinator.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCProcessCoordinator.swift",
       "kind": "StringLiteral",
       "offset": 177,
       "length": 31,
       "value": "\"com.happyoyster.alirtc.engine\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCProcessCoordinator.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCProcessCoordinator.swift",
       "kind": "IntegerLiteral",
       "offset": 1023,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCRenderView.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCRenderView.swift",
       "kind": "BooleanLiteral",
       "offset": 568,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
       "kind": "BooleanLiteral",
       "offset": 3016,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
       "kind": "BooleanLiteral",
       "offset": 3064,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
       "kind": "IntegerLiteral",
       "offset": 3108,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
       "kind": "IntegerLiteral",
       "offset": 3161,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
       "kind": "IntegerLiteral",
       "offset": 3217,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngine.swift",
       "kind": "BooleanLiteral",
       "offset": 34068,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngineProvider.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngineProvider.swift",
       "kind": "StringLiteral",
       "offset": 776,
       "length": 8,
       "value": "\"alirtc\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngineProvider.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngineProvider.swift",
       "kind": "IntegerLiteral",
       "offset": 826,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngineProvider.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/AliRTCStreamEngineProvider.swift",
       "kind": "StringLiteral",
       "offset": 995,
       "length": 14,
       "value": "\"AliRtcEngine\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterStreamAliRTC\/Sources\/RTCSessionTrace.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterStreamAliRTC\/Sources\/RTCSessionTrace.swift",
       "kind": "Array",
       "offset": 8016,
       "length": 2,

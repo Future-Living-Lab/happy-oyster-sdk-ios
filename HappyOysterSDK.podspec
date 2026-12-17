@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name     = 'HappyOysterSDK'
-  s.version = '0.3.0'
+  s.version = '0.3.1'
   s.summary  = 'Happy Oyster iOS SDK.'
   s.description = 'Happy Oyster iOS SDK for real-time interactive video experiences.'
   s.homepage = 'https://github.com/Future-Living-Lab/happyoyster-sdk-demo-ios'

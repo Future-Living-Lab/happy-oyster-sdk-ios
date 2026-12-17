@@ -18913,1764 +18913,1764 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterConfig.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterConfig.swift",
       "kind": "StringLiteral",
       "offset": 2581,
       "length": 14,
       "value": "\"\/api\/v2\/apps\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterConfig.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 3810,
       "length": 6,
       "value": "30000"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterConfig.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterConfig.swift",
       "kind": "StringLiteral",
       "offset": 6226,
       "length": 3,
       "value": "\"\/\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
       "kind": "Array",
       "offset": 669,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
       "kind": "StringLiteral",
       "offset": 704,
       "length": 9,
       "value": "\"unknown\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
       "kind": "StringLiteral",
       "offset": 744,
       "length": 9,
       "value": "\"unknown\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
       "kind": "StringLiteral",
       "offset": 781,
       "length": 9,
       "value": "\"unknown\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterEnvironmentMonitor.swift",
       "kind": "BooleanLiteral",
       "offset": 4159,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 2237,
       "length": 16,
       "value": "\"not_configured\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 2368,
       "length": 14,
       "value": "\"auth_expired\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 2479,
       "length": 19,
       "value": "\"permission_denied\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 2560,
       "length": 15,
       "value": "\"network_error\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 2643,
       "length": 17,
       "value": "\"world_not_found\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 2770,
       "length": 15,
       "value": "\"invalid_state\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 2868,
       "length": 15,
       "value": "\"invalid_param\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 3000,
       "length": 10,
       "value": "\"conflict\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 3090,
       "length": 11,
       "value": "\"not_ready\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 3226,
       "length": 20,
       "value": "\"engine_unavailable\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 3388,
       "length": 16,
       "value": "\"stream_timeout\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 3574,
       "length": 20,
       "value": "\"no_stream_auto_end\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 3651,
       "length": 14,
       "value": "\"server_error\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 3719,
       "length": 16,
       "value": "\"internal_error\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "BooleanLiteral",
       "offset": 5102,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "BooleanLiteral",
       "offset": 5686,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterError.swift",
       "kind": "StringLiteral",
       "offset": 6989,
       "length": 61,
       "value": "\"no stream engine registered; call engine.initialize() first\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
       "offset": 2876,
       "length": 6,
       "value": "100001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
       "offset": 3479,
       "length": 6,
       "value": "100002"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
       "offset": 3718,
       "length": 6,
       "value": "101001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
       "offset": 4067,
       "length": 6,
       "value": "101002"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 4295,
+      "offset": 4304,
       "length": 6,
       "value": "103001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 4783,
+      "offset": 4560,
       "length": 6,
       "value": "103002"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 5250,
+      "offset": 5006,
       "length": 6,
       "value": "103003"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 5442,
+      "offset": 5198,
       "length": 6,
       "value": "103004"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 5587,
+      "offset": 5343,
       "length": 6,
       "value": "105001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 5730,
+      "offset": 5486,
       "length": 6,
       "value": "105002"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 5885,
+      "offset": 5641,
       "length": 6,
       "value": "105003"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 6167,
+      "offset": 5923,
       "length": 6,
       "value": "105004"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 6565,
+      "offset": 6321,
       "length": 6,
       "value": "105005"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 6926,
+      "offset": 6682,
       "length": 6,
       "value": "105006"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 7175,
+      "offset": 6931,
       "length": 6,
       "value": "106001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 7382,
+      "offset": 7138,
       "length": 6,
       "value": "106002"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 7772,
+      "offset": 7528,
       "length": 6,
       "value": "106003"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 8342,
+      "offset": 8098,
       "length": 6,
       "value": "108001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 8447,
+      "offset": 8203,
       "length": 6,
       "value": "400000"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 8525,
+      "offset": 8281,
       "length": 6,
       "value": "401001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 8616,
+      "offset": 8372,
       "length": 6,
       "value": "401002"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 8697,
+      "offset": 8453,
       "length": 6,
       "value": "401003"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 8795,
+      "offset": 8551,
       "length": 6,
       "value": "401010"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 8880,
+      "offset": 8636,
       "length": 6,
       "value": "401011"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 8965,
+      "offset": 8721,
       "length": 6,
       "value": "403001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 9058,
+      "offset": 8814,
       "length": 6,
       "value": "403002"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 9147,
+      "offset": 8903,
       "length": 6,
       "value": "403003"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 9342,
+      "offset": 9098,
       "length": 6,
       "value": "403004"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 9622,
+      "offset": 9378,
       "length": 6,
       "value": "403007"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 9745,
+      "offset": 9501,
       "length": 6,
       "value": "403008"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 9797,
+      "offset": 9553,
       "length": 6,
       "value": "404000"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 9931,
+      "offset": 9687,
       "length": 6,
       "value": "409000"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 10114,
+      "offset": 9870,
       "length": 6,
       "value": "429001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 10229,
+      "offset": 9985,
       "length": 6,
       "value": "429002"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 10276,
+      "offset": 10032,
       "length": 6,
       "value": "500000"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Common\/OysterSDKError.swift",
       "kind": "IntegerLiteral",
-      "offset": 10360,
+      "offset": 10116,
       "length": 6,
       "value": "500001"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/HappyOysterCore.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/HappyOysterCore.swift",
       "kind": "StringLiteral",
       "offset": 72,
       "length": 7,
-      "value": "\"0.1.0\""
+      "value": "\"0.3.1\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/NetworkService\/OysterGatewayTelemetryTransport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/NetworkService\/OysterGatewayTelemetryTransport.swift",
       "kind": "Dictionary",
       "offset": 7111,
       "length": 593,
       "value": "[(\"sdk\/feature-gate\", \"fetchFeatureGate\"), (\"worlds\/get-travel-credential\", \"getTravelCredential\"), (\"travels\/enter-travel\", \"startTravel\"), (\"travels\/pause\", \"pauseTravel\"), (\"travels\/resume\", \"resumeTravel\"), (\"travels\/rewind\", \"rewindTravel\"), (\"travels\/instruct\", \"sendInstruct\"), (\"travels\/end\", \"endTravel\"), (\"travels\/status\", \"getTravelStatus\"), (\"worlds\/detail\", \"worldDetail\"), (\"worlds\/delete\", \"deleteWorld\"), (\"worlds\/build-status\", \"worldBuildStatus\"), (\"travels\/artifacts\", \"travelArtifacts\")]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/NetworkService\/OysterHTTPClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/NetworkService\/OysterHTTPClient.swift",
       "kind": "IntegerLiteral",
       "offset": 2699,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/NetworkService\/OysterHTTPClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/NetworkService\/OysterHTTPClient.swift",
       "kind": "IntegerLiteral",
       "offset": 2746,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+API+Coding.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+API+Coding.swift",
       "kind": "StringLiteral",
       "offset": 1195,
       "length": 14,
       "value": "\"invalid date\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+API.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+API.swift",
       "kind": "IntegerLiteral",
       "offset": 183,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+API.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+API.swift",
       "kind": "StringLiteral",
       "offset": 253,
       "length": 17,
       "value": "\"X-Oyster-App-Id\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+API.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+API.swift",
       "kind": "StringLiteral",
       "offset": 4000,
       "length": 68,
       "value": "\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+APIResponse.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+APIResponse.swift",
       "kind": "StringLiteral",
       "offset": 964,
       "length": 12,
       "value": "\"request_id\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+APIResponse.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterAPI\/Oyster+APIResponse.swift",
       "kind": "StringLiteral",
       "offset": 4561,
       "length": 12,
       "value": "\"request_id\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "IntegerLiteral",
       "offset": 130,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "IntegerLiteral",
       "offset": 148,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "IntegerLiteral",
       "offset": 169,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "IntegerLiteral",
       "offset": 188,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "StringLiteral",
       "offset": 1024,
       "length": 6,
       "value": "\"core\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "StringLiteral",
       "offset": 1131,
       "length": 9,
       "value": "\"network\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "StringLiteral",
       "offset": 1228,
       "length": 7,
       "value": "\"world\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "StringLiteral",
       "offset": 1327,
       "length": 8,
       "value": "\"stream\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "StringLiteral",
       "offset": 1442,
       "length": 9,
       "value": "\"control\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "StringLiteral",
       "offset": 1540,
       "length": 5,
       "value": "\"sdk\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/OysterLog.swift",
       "kind": "StringLiteral",
       "offset": 1640,
       "length": 11,
       "value": "\"rtc-trace\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
       "kind": "StringLiteral",
       "offset": 763,
       "length": 10,
       "value": "\"settings\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
       "kind": "StringLiteral",
       "offset": 1096,
       "length": 5,
       "value": "\"ios\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
       "kind": "StringLiteral",
       "offset": 2315,
       "length": 28,
       "value": "\"SIMULATOR_MODEL_IDENTIFIER\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
       "kind": "StringLiteral",
       "offset": 2529,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
       "kind": "IntegerLiteral",
       "offset": 2613,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
       "kind": "StringLiteral",
       "offset": 2735,
       "length": 9,
       "value": "\"unknown\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterDeviceInfo.swift",
       "kind": "StringLiteral",
       "offset": 4453,
       "length": 30,
       "value": "\"cn.happyoyster.sdk.installId\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterSettingsClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterSettingsClient.swift",
       "kind": "StringLiteral",
       "offset": 506,
       "length": 30,
       "value": "\"\/openapi\/v1\/sdk\/feature-gate\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterSettingsSnapshot.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterSettingsSnapshot.swift",
       "kind": "IntegerLiteral",
       "offset": 517,
       "length": 3,
       "value": "600"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterSettingsSnapshot.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Settings\/OysterSettingsSnapshot.swift",
       "kind": "BooleanLiteral",
       "offset": 1288,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
       "kind": "Array",
       "offset": 428,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
       "kind": "BooleanLiteral",
       "offset": 456,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
       "kind": "IntegerLiteral",
       "offset": 1963,
       "length": 3,
       "value": "500"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
       "kind": "IntegerLiteral",
       "offset": 2008,
       "length": 2,
       "value": "24"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
       "kind": "IntegerLiteral",
       "offset": 2013,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
       "kind": "IntegerLiteral",
       "offset": 2018,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterPreTravelTelemetryStore.swift",
       "kind": "IntegerLiteral",
       "offset": 2023,
       "length": 5,
       "value": "1000"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetry.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetry.swift",
       "kind": "Dictionary",
       "offset": 1211,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetry.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetry.swift",
       "kind": "BooleanLiteral",
       "offset": 1240,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "IntegerLiteral",
       "offset": 136,
       "length": 2,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "IntegerLiteral",
       "offset": 148,
       "length": 2,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "IntegerLiteral",
       "offset": 160,
       "length": 10,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 431,
       "length": 24,
       "value": "\"credential_unavailable\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 487,
       "length": 23,
       "value": "\"token_exchange_failed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 552,
       "length": 17,
       "value": "\"process_restart\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 593,
       "length": 14,
       "value": "\"rate_limited\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 16907,
       "length": 11,
       "value": "\"telemetry\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 20264,
       "length": 41,
       "value": "\"cn.happyoyster.sdk.telemetry.uv-hmac.v1\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 20661,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 20788,
       "length": 15,
       "value": "\"Asia\/Shanghai\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySchema.swift",
       "kind": "StringLiteral",
       "offset": 20836,
       "length": 12,
       "value": "\"yyyy-MM-dd\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "StringLiteral",
       "offset": 2724,
       "length": 30,
       "value": "\"cn.happyoyster.sdk.telemetry\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "BooleanLiteral",
       "offset": 6686,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "Array",
       "offset": 6901,
       "length": 30,
       "value": "[0x48, 0x4f, 0x59, 0x54, 0x01]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "StringLiteral",
       "offset": 6969,
       "length": 37,
       "value": "\"cn.happyoyster.sdk.telemetry.aes.v1\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "StringLiteral",
       "offset": 9047,
       "length": 11,
       "value": "\"telemetry\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "BooleanLiteral",
       "offset": 9073,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "StringLiteral",
       "offset": 9337,
       "length": 13,
       "value": "\"HappyOyster\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "BooleanLiteral",
       "offset": 9365,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "StringLiteral",
       "offset": 9485,
       "length": 18,
       "value": "\"telemetry-v1.bin\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetryStorage.swift",
       "kind": "BooleanLiteral",
       "offset": 9518,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "IntegerLiteral",
       "offset": 175,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "BooleanLiteral",
       "offset": 443,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "Array",
       "offset": 517,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "BooleanLiteral",
       "offset": 1639,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "Array",
       "offset": 1679,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "Array",
       "offset": 1715,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "BooleanLiteral",
       "offset": 1745,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "Array",
       "offset": 1818,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "IntegerLiteral",
       "offset": 1864,
       "length": 2,
       "value": "64"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "IntegerLiteral",
       "offset": 1898,
       "length": 3,
       "value": "512"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/OysterTelemetrySupport.swift",
       "kind": "IntegerLiteral",
       "offset": 1928,
       "length": 2,
       "value": "32"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterSLSProtobufEncoder.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterSLSProtobufEncoder.swift",
       "kind": "IntegerLiteral",
       "offset": 785,
       "length": 2,
       "value": "20"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterSLSProtobufEncoder.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterSLSProtobufEncoder.swift",
       "kind": "IntegerLiteral",
       "offset": 822,
       "length": 2,
       "value": "32"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterSLSProtobufEncoder.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterSLSProtobufEncoder.swift",
       "kind": "IntegerLiteral",
       "offset": 827,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
       "kind": "StringLiteral",
       "offset": 866,
       "length": 68,
       "value": "\"https:\/\/future-life-gateway-sls-sg.ap-southeast-1.log.aliyuncs.com\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
       "kind": "StringLiteral",
       "offset": 967,
       "length": 28,
       "value": "\"future-life-gateway-sls-sg\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
       "kind": "StringLiteral",
       "offset": 1029,
       "length": 9,
       "value": "\"ios-sdk\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
       "kind": "StringLiteral",
       "offset": 1336,
       "length": 55,
       "value": "\"https:\/\/service.happyoyster.com\/api\/sdk\/telemetry\/sts\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
       "kind": "StringLiteral",
       "offset": 1450,
       "length": 59,
       "value": "\"https:\/\/pre-service.happyoyster.com\/api\/sdk\/telemetry\/sts\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryAuthClient.swift",
       "kind": "Array",
       "offset": 10689,
       "length": 80,
       "value": "[\"AccessKeyId\", \"AccessKeySecret\", \"SecurityToken\", \"Expiration\"]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryTime.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryTime.swift",
       "kind": "StringLiteral",
       "offset": 1242,
       "length": 33,
       "value": "\"EEE, dd MMM yyyy HH:mm:ss 'GMT'\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryTime.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryTime.swift",
       "kind": "StringLiteral",
       "offset": 1342,
       "length": 30,
       "value": "\"yyyy-MM-dd'T'HH:mm:ss.SSS'Z'\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryTime.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Transport\/OysterTelemetryTime.swift",
       "kind": "StringLiteral",
       "offset": 1433,
       "length": 26,
       "value": "\"yyyy-MM-dd'T'HH:mm:ss'Z'\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
       "kind": "Dictionary",
       "offset": 396,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
       "kind": "IntegerLiteral",
       "offset": 439,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
       "kind": "IntegerLiteral",
       "offset": 480,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
       "kind": "IntegerLiteral",
       "offset": 523,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
       "kind": "IntegerLiteral",
       "offset": 566,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
       "kind": "IntegerLiteral",
       "offset": 2126,
       "length": 5,
       "value": "3000"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
       "kind": "IntegerLiteral",
       "offset": 2174,
       "length": 5,
       "value": "1024"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryDiagnostics.swift",
       "kind": "IntegerLiteral",
       "offset": 2182,
       "length": 5,
       "value": "1024"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4739,
       "length": 2,
       "value": "24"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4744,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4749,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4754,
       "length": 5,
       "value": "1000"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4805,
       "length": 3,
       "value": "500"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4853,
       "length": 3,
       "value": "512"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4859,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4914,
       "length": 3,
       "value": "512"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4967,
       "length": 3,
       "value": "256"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetentionPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 4973,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetryPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetryPolicy.swift",
       "kind": "Array",
       "offset": 481,
       "length": 16,
       "value": "[1.0, 4.0, 16.0]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetryPolicy.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTelemetryRetryPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 544,
       "length": 3,
       "value": "300"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "Array",
       "offset": 535,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 638,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 670,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 704,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 796,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 835,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 1149,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 1197,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 1230,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 1436,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 10853,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "StringLiteral",
       "offset": 13845,
       "length": 176,
       "value": "\"telemetry upload failed travel_trace_id=\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "StringLiteral",
       "offset": 13929,
       "length": 1,
       "value": "\" event_count=\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "StringLiteral",
       "offset": 13984,
       "length": 6,
       "value": "\" result=\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "StringLiteral",
       "offset": 14001,
       "length": 6357,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 14145,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 14302,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 14312,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 14912,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 15024,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 15083,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 15110,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 15170,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 15180,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 15291,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 15346,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 15405,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 15415,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "IntegerLiteral",
       "offset": 15677,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Telemetry\/Travel\/OysterTravelTelemetryActor.swift",
       "kind": "BooleanLiteral",
       "offset": 15687,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 210,
       "length": 26,
       "value": "\"setup_silent_mic_success\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 267,
       "length": 23,
       "value": "\"setup_silent_mic_fail\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 324,
       "length": 25,
       "value": "\"rtc_joinchannel_success\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 380,
       "length": 22,
       "value": "\"rtc_joinchannel_fail\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 434,
       "length": 22,
       "value": "\"rtc_remoteUserOnline\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 492,
       "length": 32,
       "value": "\"rtc_remoteTrackAvailableNotify\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 555,
       "length": 21,
       "value": "\"rtc_playbackStarted\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 602,
       "length": 16,
       "value": "\"rtc_streamStop\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 650,
       "length": 23,
       "value": "\"rtc_dataChannel_ready\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 704,
       "length": 22,
       "value": "\"send_command_success\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 754,
       "length": 19,
       "value": "\"send_command_fail\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 802,
       "length": 20,
       "value": "\"rtc_status_changed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 843,
       "length": 11,
       "value": "\"rtc_error\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 882,
       "length": 18,
       "value": "\"rtc_leaveChannel\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 926,
       "length": 16,
       "value": "\"sdk_initialize\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 969,
       "length": 18,
       "value": "\"sdk_start_travel\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1019,
       "length": 23,
       "value": "\"sdk_environment_ready\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1069,
       "length": 18,
       "value": "\"sdk_pause_travel\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1115,
       "length": 19,
       "value": "\"sdk_resume_travel\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1162,
       "length": 19,
       "value": "\"sdk_rewind_travel\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1206,
       "length": 16,
       "value": "\"sdk_end_travel\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1250,
       "length": 19,
       "value": "\"sdk_send_instruct\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1304,
       "length": 27,
       "value": "\"sdk_travel_status_changed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1352,
       "length": 11,
       "value": "\"sdk_error\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1383,
       "length": 10,
       "value": "\"api_call\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "StringLiteral",
       "offset": 1430,
       "length": 28,
       "value": "\"telemetry_delivery_summary\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceEvent.swift",
       "kind": "BooleanLiteral",
       "offset": 7396,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 639,
       "length": 15,
       "value": "\"local_release\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 1391,
       "length": 14,
       "value": "\"enter_travel\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 1474,
       "length": 12,
       "value": "\"rtc_config\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 1555,
       "length": 14,
       "value": "\"stream_start\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 1633,
       "length": 15,
       "value": "\"pause_request\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 1713,
       "length": 16,
       "value": "\"resume_request\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 1794,
       "length": 16,
       "value": "\"rewind_request\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 1886,
       "length": 15,
       "value": "\"instruct_http\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 2044,
       "length": 15,
       "value": "\"publish_audio\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 2130,
       "length": 10,
       "value": "\"mute_mic\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 2217,
       "length": 11,
       "value": "\"join_sync\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 2303,
       "length": 15,
       "value": "\"join_callback\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 2396,
       "length": 14,
       "value": "\"remote_track\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 2490,
       "length": 13,
       "value": "\"render_bind\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 2580,
       "length": 14,
       "value": "\"data_channel\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 2871,
       "length": 15,
       "value": "\"local_release\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 3163,
       "length": 18,
       "value": "\"remote_subscribe\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 3485,
       "length": 15,
       "value": "\"invalid_state\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 3578,
       "length": 11,
       "value": "\"not_ready\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 3901,
       "length": 20,
       "value": "\"channel_terminated\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 3983,
       "length": 16,
       "value": "\"remote_offline\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 4062,
       "length": 14,
       "value": "\"video_closed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceFields.swift",
       "kind": "StringLiteral",
       "offset": 4222,
       "length": 13,
       "value": "\"user_closed\""
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceManager.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTraceManager.swift",
       "kind": "Dictionary",
       "offset": 479,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
       "kind": "IntegerLiteral",
       "offset": 211,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
       "kind": "BooleanLiteral",
       "offset": 249,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
       "kind": "BooleanLiteral",
       "offset": 276,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
       "kind": "IntegerLiteral",
       "offset": 619,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61193758\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/61254883\/workspace\/HappyOysterCore\/Sources\/Trace\/OysterTravelTrace.swift",
       "kind": "IntegerLiteral",
       "offset": 654,
       "length": 1,
